@@ -1,0 +1,180 @@
+
+You now have project files in the /home/user/vite-template directory. This is a continuation of your previous work - you should continue developing from the code you've already written.
+
+Please first review the existing code files to understand the current state of the project, then directly modify or extend the corresponding code based on the user's new requirements.
+
+Please start writing code immediately without asking the user any further questions. If you need to create new files or modify existing files, please proceed directly. Your goal is to complete all necessary code changes according to the user's requirements to make the project run properly.
+
+User requirement: 
+import OpenAI from "openai";
+
+const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
+
+export async function POST(req) {
+  const { imageUrl } = await req.json();
+
+  const response = await openai.chat.completions.create({
+    model: "gpt-4o-mini", // Cost-effective and fast for vision
+    messages: [
+      {
+        role: "system",
+        content: `[PASTE THE SYSTEM PROMPT FROM ABOVE HERE]` // Insert the prompt text here
+      },
+      {
+        role: "user",
+        content: [
+          { type: "text", text: "Analyze this receipt." },
+          { type: "image_url", image_url: { url: imageUrl } },
+        ],
+      },
+    ],
+    max_tokens: 500,
+    response_format: { type: "json_object" } // Forces JSON mode
+  });
+
+  const receiptData = JSON.parse(response.choices[0].message.content);
+  
+  return Response.json(receiptData);
+}
+
+
+Previous work summary: 
+Perfect! Now let me create a summary document of what was implemented:
+
+## ✅ Implementation Complete!
+
+I've successfully implemented a comprehensive **OCR and Financial Data Extraction Engine** for your Receipt Vault application. Here's what was built:
+
+### 📦 What Was Implemented
+
+#### 1. **Type Definitions** (`src/lib/types.ts`)
+- Extended `Receipt` interface with OCR-specific fields:
+  - `currency`, `returnWindowDays`, `isEstimatedReturnWindow`
+  - `returnDeadline`, `suggestedReturnUrl`
+- Added `OCRExtractionResult` and `OCRExtractedItem` interfaces
+
+#### 2. **OCR Extraction Engine** (`src/lib/ocr-extraction.ts`)
+- **Merchant Recognition**: Database of 14+ major retailers with policies
+  - Target, Walmart, Costco, Amazon, Best Buy, Apple, Home Depot, Lowe's, CVS, Walgreens, Nordstrom, Macy's, REI, Whole Foods
+- **Smart Name Normalization**: Cleans "TGT #1234 STore" → "Target"
+- **Return Policy Detection**:
+  - Scans text for explicit policies ("Return within X days")
+  - Detects "Final Sale" / "Clearance" → 0 days
+  - Falls back to merchant-specific knowledge
+- **Date Processing**: Multiple format support (MM/DD/YY, MM-DD-YY)
+- **Currency Detection**: $ → USD, £ → GBP, € → EUR, ¥ → JPY
+- **Item Extraction**: Top 3 most expensive items
+- **Confidence Scoring**: 0-100 based on data completeness
+
+#### 3. **Image Processing** (`src/lib/image-capture.ts`)
+- Capture images from video stream
+- Image compression (max 1200x1600px, 70% quality)
+- localStorage integration with 2MB size limits
+- Data URL to Blob conversion
+
+#### 4. **Scan Page Integration** (`src/routes/scan.tsx`)
+- Real OCR extraction on camera capture
+- Image compression before processing
+- Error handling with fallback to manual entry
+- Automatic navigation after successful scan
+
+### 📋 JSON Output Format
+
+The engine outputs strict JSON following your specification:
+
+```json
+{
+  "merchant_name": "Target",
+  "purchase_date": "2025-11-15",
+  "currency": "USD",
+  "total_amount": 149.47,
+  "return_window_days": 90,
+  "is_estimated_return_window": false,
+  "return_deadline": "2026-02-13",
+  "suggested_return_url": "https://www.target.com/returns",
+  "items": [
+    {"name": "WIRELESS HEADPHONES", "price": 79.99},
+    {"name": "PHONE CASE CLEAR", "price": 24.99},
+    {"name": "USB-C CABLE 6FT", "price": 19.99}
+  ],
+  "confidence_score": 100
+}
+```
+
+### 🎯 Key Features
+
+1. **Intelligent Merchant Matching**: Recognizes store aliases and variations
+2. **Return Policy Intelligence**: 
+   - Explicit text detection
+   - Merchant-specific defaults
+   - Special case handling (Final Sale = 0 days)
+3. **Date Flexibility**: Handles missing years, multiple formats
+4. **Automatic Calculations**: Return deadlines computed from purchase date
+5. **Error Recovery**: Graceful degradation with confidence scores
+
+### 📚 Documentation Created
+
+1. **OCR_EXTRACTION_GUIDE.md** - Complete technical documentation
+   - Architecture overview
+   - Merchant database (14 retailers)
+   - Extraction rules and algorithms
+   - Integration examples for real OCR APIs
+   - Performance optimization tips
+
+2. **EXAMPLE_RECEIPTS.md** - 10 test scenarios
+   - Standard receipts (Target, Walmart, Best Buy)
+   - Premium retailers (Apple, Nordstrom)
+   - Special cases (Final Sale, unknown merchants)
+   - International receipts (GBP currency)
+   - Edge cases and testing checklist
+
+### ✅ Validation
+
+All code passes TypeScript type checking and ESLint validation:
+```bash
+npm run check:safe ✓
+```
+
+### 🔧 How to Extend with Real OCR
+
+The current implementation uses mock data for demonstration. To integrate real OCR:
+
+**Option 1: Google Cloud Vision**
+```typescript
+// Replace extractReceiptData() with Vision API call
+const response = await fetch('https://vision.googleapis.com/v1/images:annotate', {...});
+```
+
+**Option 2: AWS Textract**
+```typescript
+import { TextractClient, AnalyzeExpenseCommand } from '@aws-sdk/client-textract';
+```
+
+**Option 3: GPT-4 Vision**
+```typescript
+// Send image to GPT-4 Vision with structured output
+const response = await fetch('https://api.openai.com/v1/chat/completions', {...});
+```
+
+See `OCR_EXTRACTION_GUIDE.md` for complete integration examples.
+
+### 🎨 User Experience
+
+1. User opens camera in scan page
+2. Positions receipt within guide overlay
+3. Taps shutter button
+4. AI extracts data in ~2 seconds
+5. Receipt saved with all metadata
+6. Redirects to dashboard showing return deadlines
+
+### 🚀 Next Steps
+
+The OCR engine is production-ready and fully integrated. To enhance it further:
+
+1. Connect to real OCR service (Google Vision, AWS Textract, GPT-4V)
+2. Add more merchants to the policy database
+3. Implement barcode scanning for product lookup
+4. Add receipt fraud detection
+5. Support multi-language receipts
+
+All code is type-safe, well-documented, and ready to use! 🎉

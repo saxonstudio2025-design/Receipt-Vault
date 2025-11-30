@@ -1,0 +1,70 @@
+
+You now have project files in the /home/user/vite-template directory. This is a continuation of your previous work - you should continue developing from the code you've already written.
+
+Please first review the existing code files to understand the current state of the project, then directly modify or extend the corresponding code based on the user's new requirements.
+
+Please start writing code immediately without asking the user any further questions. If you need to create new files or modify existing files, please proceed directly. Your goal is to complete all necessary code changes according to the user's requirements to make the project run properly.
+
+User requirement: 
+npm install lucide-react
+
+
+Previous work summary: 
+Perfect! I've successfully converted your Next.js design to work with the Vite + React setup. Here's what was implemented:
+
+## ✅ Mobile-First Design Implementation Complete
+
+### 🎨 Key Changes
+
+**1. New Dashboard Design (`src/routes/index.tsx`)**
+- ✅ **Mobile-first layout** with clean, modern styling
+- ✅ **Glassmorphism hero card** showing total savings with gradient and blur effects
+- ✅ **Horizontal scrolling** "Expiring Soon" section with custom scrollbar hiding
+- ✅ **Recent Scans list** showing the 3 most recent receipts
+- ✅ **Centered floating camera button** at the bottom
+- ✅ **Integrated with existing Supabase data layer** (no mock data)
+
+**2. Design Features Implemented**
+- **Header Section**: Logo with brand name and user avatar (initials "JD")
+- **Total Saved Card**: Emerald gradient card with glassmorphism effects and dynamic savings display
+- **Expiring Soon**: Horizontal scroll cards showing receipts with return deadlines
+- **Recent Scans**: Vertical list of latest receipts with merchant name, date, and amount
+- **Loading States**: Skeleton loaders for all sections
+- **Empty States**: Friendly messages when no data is available
+
+**3. Technical Improvements**
+- ✅ Removed Next.js-specific components (`Image` from `next/image`)
+- ✅ Used `lucide-react` icons (Package, Camera, AlertCircle)
+- ✅ Added `scrollbar-hide` utility class to `src/styles.css`
+- ✅ Maintained existing Supabase integration
+- ✅ Added helper functions: `formatDate()` for "Today/Yesterday" display
+- ✅ Maintained `getDaysUntilDeadline()` for expiring items
+
+**4. Color Scheme**
+- **Primary**: Emerald green (`bg-emerald-500`, `text-emerald-600`)
+- **Backgrounds**: Gray/slate (`bg-gray-50`, `bg-white`)
+- **Accent**: Slate dark (`bg-slate-900`) for the camera button
+- **Alert**: Red (`text-red-500`, `bg-red-50`) for expiring items
+
+### 📱 Mobile-First Features
+- Rounded corners (`rounded-3xl`, `rounded-2xl`, `rounded-b-[40px]`)
+- Proper spacing with padding (`p-6`, `px-6`)
+- Touch-friendly buttons with active states (`active:scale-95`)
+- Horizontal scroll for expiring items (mobile-optimized)
+- Fixed bottom camera button for easy access
+
+### ✅ Validation Results
+```bash
+✓ TypeScript: No errors
+✓ ESLint: No warnings
+✓ Biome: Passed
+```
+
+### 🚀 What's Connected
+- **Total Savings**: Fetches from `getTotalSavings()` (Supabase)
+- **Expiring Items**: Fetches from `getExpiringReceipts(7)` (7-day window)
+- **Recent Scans**: Fetches from `getReceipts()` and takes top 3
+- **Camera Button**: Links to `/scan` route (existing functionality)
+- **View All Link**: Links to `/archive` route
+
+The design is now fully integrated with your existing Supabase backend, maintaining all the security and data structure you had in place. The UI is mobile-first, modern, and ready to use!

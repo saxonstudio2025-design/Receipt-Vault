@@ -1,0 +1,129 @@
+2025-11-30T01:01:05.856Z [DEBUG] Watching for changes in setting files /home/user/.claude/settings.json, /home/user/vite-template/.claude/settings.json...
+2025-11-30T01:01:05.875Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2025-11-30T01:01:05.875Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2025-11-30T01:01:05.875Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2025-11-30T01:01:05.876Z [DEBUG] [LSP SERVER MANAGER] initialize() called
+2025-11-30T01:01:05.876Z [DEBUG] [LSP SERVER MANAGER] Calling getAllLspServers()
+2025-11-30T01:01:05.878Z [DEBUG] Writing to temp file: /home/user/.claude/settings.json.tmp.3056.1764464465878
+2025-11-30T01:01:05.878Z [DEBUG] Preserving file permissions: 100644
+2025-11-30T01:01:05.881Z [DEBUG] Temp file written successfully, size: 50 bytes
+2025-11-30T01:01:05.881Z [DEBUG] Applied original permissions to temp file
+2025-11-30T01:01:05.881Z [DEBUG] Renaming /home/user/.claude/settings.json.tmp.3056.1764464465878 to /home/user/.claude/settings.json
+2025-11-30T01:01:05.881Z [DEBUG] File /home/user/.claude/settings.json written atomically
+2025-11-30T01:01:05.885Z [DEBUG] Writing to temp file: /home/user/.claude.json.tmp.3056.1764464465884
+2025-11-30T01:01:05.885Z [DEBUG] Preserving file permissions: 100644
+2025-11-30T01:01:05.886Z [DEBUG] Temp file written successfully, size: 374 bytes
+2025-11-30T01:01:05.886Z [DEBUG] Applied original permissions to temp file
+2025-11-30T01:01:05.886Z [DEBUG] Renaming /home/user/.claude.json.tmp.3056.1764464465884 to /home/user/.claude.json
+2025-11-30T01:01:05.886Z [DEBUG] File /home/user/.claude.json written atomically
+2025-11-30T01:01:05.888Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2025-11-30T01:01:05.894Z [DEBUG] Total LSP servers loaded: 0
+2025-11-30T01:01:05.895Z [DEBUG] Writing to temp file: /home/user/.claude.json.tmp.3056.1764464465895
+2025-11-30T01:01:05.895Z [DEBUG] Preserving file permissions: 100644
+2025-11-30T01:01:05.896Z [DEBUG] Temp file written successfully, size: 374 bytes
+2025-11-30T01:01:05.896Z [DEBUG] Applied original permissions to temp file
+2025-11-30T01:01:05.896Z [DEBUG] Renaming /home/user/.claude.json.tmp.3056.1764464465895 to /home/user/.claude.json
+2025-11-30T01:01:05.896Z [DEBUG] File /home/user/.claude.json written atomically
+2025-11-30T01:01:05.897Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2025-11-30T01:01:05.897Z [DEBUG] LSP manager initialized with 0 servers
+2025-11-30T01:01:05.897Z [DEBUG] LSP server manager initialized successfully
+2025-11-30T01:01:05.897Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2025-11-30T01:01:05.926Z [DEBUG] Loading skills from directories: managed=/etc/claude-code/.claude/skills, user=/home/user/.claude/skills, project=/home/user/vite-template/.claude/skills
+2025-11-30T01:01:05.926Z [DEBUG] >>>>> getPluginSkills CALLED <<<<<
+2025-11-30T01:01:06.015Z [DEBUG] Creating shell snapshot for bash (/bin/bash)
+2025-11-30T01:01:06.015Z [DEBUG] Looking for shell config file: /home/user/.bashrc
+2025-11-30T01:01:06.015Z [DEBUG] Snapshots directory: /home/user/.claude/shell-snapshots
+2025-11-30T01:01:06.016Z [DEBUG] Creating snapshot at: /home/user/.claude/shell-snapshots/snapshot-bash-1764464466015-ekdx1m.sh
+2025-11-30T01:01:06.016Z [DEBUG] Shell binary exists: true
+2025-11-30T01:01:06.016Z [DEBUG] Execution timeout: 10000ms
+2025-11-30T01:01:06.021Z [DEBUG] Writing to temp file: /home/user/.claude/todos/14316139-8c69-4c45-8219-901f7cc3b7ec-agent-14316139-8c69-4c45-8219-901f7cc3b7ec.json.tmp.3056.1764464466021
+2025-11-30T01:01:06.023Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-11-30T01:01:06.023Z [DEBUG] Renaming /home/user/.claude/todos/14316139-8c69-4c45-8219-901f7cc3b7ec-agent-14316139-8c69-4c45-8219-901f7cc3b7ec.json.tmp.3056.1764464466021 to /home/user/.claude/todos/14316139-8c69-4c45-8219-901f7cc3b7ec-agent-14316139-8c69-4c45-8219-901f7cc3b7ec.json
+2025-11-30T01:01:06.024Z [DEBUG] File /home/user/.claude/todos/14316139-8c69-4c45-8219-901f7cc3b7ec-agent-14316139-8c69-4c45-8219-901f7cc3b7ec.json written atomically
+2025-11-30T01:01:06.025Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2025-11-30T01:01:06.025Z [DEBUG] Total plugin skills loaded: 0
+2025-11-30T01:01:06.025Z [DEBUG] Total plugin commands loaded: 0
+2025-11-30T01:01:06.025Z [DEBUG] Registered 0 hooks from 0 plugins
+2025-11-30T01:01:06.039Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2025-11-30T01:01:06.044Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2025-11-30T01:01:06.062Z [DEBUG] Git remote URL: null
+2025-11-30T01:01:06.062Z [DEBUG] No git remote URL found
+2025-11-30T01:01:06.062Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2025-11-30T01:01:06.069Z [DEBUG] Shell snapshot created successfully (1685 bytes)
+2025-11-30T01:01:06.071Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=/usr/local/lib/node_modules/@anthropic-ai/claude-code/vendor/ripgrep/x64-linux/rg)
+2025-11-30T01:01:06.109Z [DEBUG] Total plugin agents loaded: 0
+2025-11-30T01:01:06.139Z [DEBUG] Getting matching hook commands for SessionStart with query: startup
+2025-11-30T01:01:06.139Z [DEBUG] Found 3 hook matchers in settings
+2025-11-30T01:01:06.139Z [DEBUG] Matched 2 unique hooks for query "startup" (2 before deduplication)
+2025-11-30T01:01:06.161Z [DEBUG] Getting matching hook commands for SubagentStart with query: Explore
+2025-11-30T01:01:06.161Z [DEBUG] Found 0 hook matchers in settings
+2025-11-30T01:01:06.161Z [DEBUG] Matched 0 unique hooks for query "Explore" (0 before deduplication)
+2025-11-30T01:01:06.166Z [DEBUG] Writing to temp file: /home/user/.claude.json.tmp.3056.1764464466166
+2025-11-30T01:01:06.166Z [DEBUG] Preserving file permissions: 100644
+2025-11-30T01:01:06.171Z [DEBUG] Temp file written successfully, size: 374 bytes
+2025-11-30T01:01:06.171Z [DEBUG] Applied original permissions to temp file
+2025-11-30T01:01:06.171Z [DEBUG] Renaming /home/user/.claude.json.tmp.3056.1764464466166 to /home/user/.claude.json
+2025-11-30T01:01:06.171Z [DEBUG] File /home/user/.claude.json written atomically
+2025-11-30T01:01:06.213Z [DEBUG] Getting matching hook commands for SubagentStart with query: Plan
+2025-11-30T01:01:06.213Z [DEBUG] Found 0 hook matchers in settings
+2025-11-30T01:01:06.213Z [DEBUG] Matched 0 unique hooks for query "Plan" (0 before deduplication)
+2025-11-30T01:01:06.218Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-30T01:01:06.220Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-30T01:01:06.224Z [DEBUG] Total plugin output styles loaded: 0
+2025-11-30T01:01:06.244Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-30T01:01:06.244Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-30T01:01:06.245Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-30T01:01:06.245Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-30T01:01:06.247Z [DEBUG] Writing to temp file: /home/user/.claude.json.tmp.3056.1764464466247
+2025-11-30T01:01:06.247Z [DEBUG] Preserving file permissions: 100644
+2025-11-30T01:01:06.248Z [DEBUG] Temp file written successfully, size: 374 bytes
+2025-11-30T01:01:06.248Z [DEBUG] Applied original permissions to temp file
+2025-11-30T01:01:06.248Z [DEBUG] Renaming /home/user/.claude.json.tmp.3056.1764464466247 to /home/user/.claude.json
+2025-11-30T01:01:06.249Z [DEBUG] File /home/user/.claude.json written atomically
+2025-11-30T01:01:06.250Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-11-30T01:01:06.250Z [DEBUG] Found 0 hook matchers in settings
+2025-11-30T01:01:06.250Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-11-30T01:01:06.259Z [DEBUG] Slash commands included in SlashCommand tool:
+2025-11-30T01:01:06.259Z [DEBUG] Skills and commands included in Skill tool:
+2025-11-30T01:01:06.857Z [DEBUG] Stream started - received first chunk
+2025-11-30T01:01:07.719Z [DEBUG] Stream started - received first chunk
+2025-11-30T01:01:08.561Z [DEBUG] Stream started - received first chunk
+2025-11-30T01:01:08.847Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-11-30T01:01:08.847Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2025-11-30T01:01:08.847Z [DEBUG] Found 0 hook matchers in settings
+2025-11-30T01:01:08.847Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-30T01:01:09.264Z [DEBUG] Stream started - received first chunk
+2025-11-30T01:01:09.388Z [DEBUG] No session environment scripts found
+2025-11-30T01:01:09.413Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-30T01:01:09.413Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-30T01:01:09.413Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-30T01:01:09.413Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-30T01:01:09.876Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2025-11-30T01:01:09.876Z [DEBUG] Found 0 hook matchers in settings
+2025-11-30T01:01:09.876Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-11-30T01:01:10.725Z [DEBUG] Stream started - received first chunk
+2025-11-30T01:01:12.423Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-11-30T01:01:12.423Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2025-11-30T01:01:12.423Z [DEBUG] Found 0 hook matchers in settings
+2025-11-30T01:01:12.423Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-30T01:01:12.854Z [DEBUG] Stream started - received first chunk
+2025-11-30T01:01:12.871Z [DEBUG] Stream started - received first chunk
+2025-11-30T01:01:13.479Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2025-11-30T01:01:13.479Z [DEBUG] Found 2 hook matchers in settings
+2025-11-30T01:01:13.479Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-30T01:01:13.488Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-30T01:01:13.488Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-30T01:01:13.488Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-30T01:01:13.488Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-30T01:01:13.919Z [DEBUG] Stream started - received first chunk
+2025-11-30T01:01:14.816Z [DEBUG] Stream started - received first chunk
+2025-11-30T01:01:14.989Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2025-11-30T01:01:14.989Z [DEBUG] Found 0 hook matchers in settings
+2025-11-30T01:01:14.989Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-11-30T01:01:16.464Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-11-30T01:01:16.464Z [DEBUG] Found 1 hook matchers in settings
+2025-11-30T01:01:16.464Z [DEBUG] Matched 1 unique hooks for query "no match query" (1 before deduplication)
+2025-11-30T01:01:27.066Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-30T01:01:27.073Z [DEBUG] Getting matching hook commands for SessionEnd with query: other
+2025-11-30T01:01:27.073Z [DEBUG] Found 0 hook matchers in settings
+2025-11-30T01:01:27.073Z [DEBUG] Matched 0 unique hooks for query "other" (0 before deduplication)

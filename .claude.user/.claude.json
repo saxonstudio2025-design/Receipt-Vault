@@ -1,0 +1,12 @@
+{
+  "installMethod": "unknown",
+  "cachedStatsigGates": {
+    "tengu_disable_bypass_permissions_mode": false,
+    "tengu_tool_pear": false,
+    "tengu_web_tasks": false
+  },
+  "firstStartTime": "2025-11-29T19:46:25.600Z",
+  "sonnet45MigrationComplete": true,
+  "opus45MigrationComplete": true,
+  "userID": "b09d0ad4b8031ce2b421cc65758b0f855870f29e906392848fba8c95c972d911"
+}

@@ -1,0 +1,102 @@
+
+You now have project files in the /home/user/vite-template directory. This is a continuation of your previous work - you should continue developing from the code you've already written.
+
+Please first review the existing code files to understand the current state of the project, then directly modify or extend the corresponding code based on the user's new requirements.
+
+Please start writing code immediately without asking the user any further questions. If you need to create new files or modify existing files, please proceed directly. Your goal is to complete all necessary code changes according to the user's requirements to make the project run properly.
+
+User requirement: 
+      // F. Trigger the AI
+      // We don't await this because we don't want the user to wait on the UI.
+      // We let it run in the background.
+      fetch('/api/analyze', { 
+        method: 'POST', 
+        body: JSON.stringify({ 
+          receiptId: data[0].id,      // The ID of the row we just created
+          imagePath: filePath // The path inside the bucket (user_id/filename.jpg)
+        }) 
+      });
+
+      alert("Receipt saved! AI is analyzing it in the background.");
+
+
+Previous work summary: 
+Perfect! I've successfully adapted your Next.js receipt analysis code to work with the Vite + React architecture. Here's what I've implemented:
+
+## ✅ What Was Built
+
+### 1. **Backend API Server** (`server/`)
+- **Express server** with TypeScript running on port 3001
+- **Receipt analysis endpoint** (`POST /api/analyze`) that:
+  - Creates temporary signed URLs for private Supabase storage
+  - Sends images to OpenAI GPT-4o-mini Vision API
+  - Parses structured JSON receipt data
+  - Calculates return deadlines
+  - Updates Supabase database with extracted information
+
+### 2. **Environment Configuration**
+Updated `.env.local` with:
+- `VITE_SUPABASE_URL` - Client-side Supabase URL
+- `VITE_SUPABASE_ANON_KEY` - Client-side anonymous key
+- `SUPABASE_SERVICE_ROLE_KEY` - Server-side admin key (bypasses RLS)
+- `OPENAI_API_KEY` - GPT-4 Vision API key
+- `PORT` - Backend server port (3001)
+
+### 3. **Frontend Integration**
+Updated `src/routes/index.tsx` to:
+- Call the backend API after uploading receipts
+- Pass `imagePath` and `receiptId` to the analysis endpoint
+- Handle success/error responses
+- Refresh the UI with analyzed data
+
+### 4. **NPM Scripts**
+Added to `package.json`:
+- `npm run server` - Run backend API only
+- `npm run dev:full` - Run both frontend (3000) and backend (3001) concurrently
+
+## 🚀 How to Use
+
+1. **Add your API keys** to `.env.local`:
+   - Replace `your_supabase_url_here` with your Supabase project URL
+   - Replace all placeholder keys with real credentials
+
+2. **Start both servers**:
+   ```bash
+   npm run dev:full
+   ```
+
+3. **Or run separately**:
+   ```bash
+   # Terminal 1
+   npm run dev
+   
+   # Terminal 2
+   npm run server
+   ```
+
+4. **Upload a receipt** via the camera button - the AI will automatically analyze it!
+
+## 📁 File Structure
+
+```
+/home/user/vite-template/
+├── server/
+│   ├── index.ts           # Express server setup
+│   └── api/
+│       └── analyze.ts     # Receipt analysis endpoint
+├── src/
+│   └── routes/
+│       └── index.tsx      # Updated with API call
+├── .env.local             # Environment variables
+├── package.json           # Added server scripts
+└── SETUP_API.md          # Complete setup guide
+```
+
+## 🔑 Key Differences from Next.js
+
+- **No Next.js API routes** → Separate Express server
+- **No server-side only env vars** → All env vars in `.env.local`
+- **Runs on two ports** → Frontend (3000) + Backend (3001)
+- **CORS enabled** → Backend accepts requests from frontend
+
+All TypeScript checks pass! The implementation is ready to use once you add your actual API keys.

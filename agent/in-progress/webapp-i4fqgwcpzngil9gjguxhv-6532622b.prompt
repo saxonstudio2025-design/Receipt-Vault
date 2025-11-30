@@ -1,0 +1,214 @@
+
+You now have project files in the /home/user/vite-template directory. This is a continuation of your previous work - you should continue developing from the code you've already written.
+
+Please first review the existing code files to understand the current state of the project, then directly modify or extend the corresponding code based on the user's new requirements.
+
+Please start writing code immediately without asking the user any further questions. If you need to create new files or modify existing files, please proceed directly. Your goal is to complete all necessary code changes according to the user's requirements to make the project run properly.
+
+User requirement: 
+'use client';
+
+import { Camera, ArrowRight, AlertCircle, Package } from 'lucide-react';
+import Image from 'next/image';
+
+export default function Home() {
+  // Mock data to visualize the design before we connect the DB
+  const expiringItems = [
+    { id: 1, name: 'Sony WH-1000XM5', daysLeft: 2, img: '/sony.jpg' },
+    { id: 2, name: 'Zara Jacket', daysLeft: 5, img: '/zara.jpg' },
+  ];
+
+  const recentScans = [
+    { id: 1, merchant: 'Target', date: 'Today', amount: '$124.50' },
+    { id: 2, merchant: 'Best Buy', date: 'Yesterday', amount: '$42.99' },
+    { id: 3, merchant: 'Home Depot', date: 'Oct 24', amount: '$15.00' },
+  ];
+
+  return (
+    <main className="min-h-screen bg-gray-50 pb-24 relative font-sans">
+      
+      {/* 1. TOP HEADER & SAVINGS CARD */}
+      <div className="bg-white p-6 pb-8 rounded-b-[40px] shadow-sm relative z-10">
+        <div className="flex justify-between items-center mb-6">
+          {/* Logo Placement */}
+          <div className="flex items-center gap-2">
+            <div className="w-10 h-10 relative">
+               {/* Make sure your logo file is named 'logo.png' in the public folder */}
+               <Image 
+                 src="/logo.png" 
+                 alt="Receipt Vault Logo" 
+                 fill
+                 className="object-contain"
+               />
+            </div>
+            <span className="font-bold text-slate-800 text-xl tracking-tight">ReceiptVault</span>
+          </div>
+          <div className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center text-gray-500">
+            <span className="text-sm font-semibold">JD</span>
+          </div>
+        </div>
+
+        {/* The "Total Saved" Hero Card with Glassmorphism */}
+        <div className="relative overflow-hidden bg-emerald-500 rounded-3xl p-6 shadow-xl shadow-emerald-200 text-white">
+          <div className="absolute top-0 right-0 w-32 h-32 bg-white opacity-10 rounded-full -mr-10 -mt-10 blur-2xl"></div>
+          <div className="absolute bottom-0 left-0 w-24 h-24 bg-black opacity-5 rounded-full -ml-5 -mb-5 blur-xl"></div>
+          
+          <p className="text-emerald-50 text-sm font-medium mb-1">Total Saved This Year</p>
+          <h1 className="text-4xl font-bold mb-4">$1,240.00</h1>
+          
+          <div className="flex gap-2">
+            <div className="bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-xs font-medium flex items-center">
+              + $120 this month
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* 2. URGENCY SECTION (Horizontal Scroll) */}
+      <div className="mt-6 px-6">
+        <div className="flex justify-between items-end mb-4">
+          <h2 className="text-slate-800 font-bold text-lg">Expiring Soon</h2>
+          <span className="text-emerald-600 text-xs font-semibold">View All</span>
+        </div>
+        
+        <div className="flex gap-4 overflow-x-auto pb-4 scrollbar-hide">
+          {expiringItems.map((item) => (
+            <div key={item.id} className="min-w-[160px] bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex-shrink-0">
+              <div className="h-24 bg-gray-100 rounded-xl mb-3 relative overflow-hidden flex items-center justify-center text-gray-400">
+                {/* Placeholder for product image */}
+                <Package size={32} />
+              </div>
+              <h3 className="font-bold text-slate-700 text-sm truncate">{item.name}</h3>
+              <div className="mt-2 flex items-center gap-1.5 text-red-500 bg-red-50 px-2 py-1 rounded-lg w-fit">
+                <AlertCircle size={12} />
+                <span className="text-xs font-bold">{item.daysLeft} Days left</span>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* 3. RECENT SCANS LIST */}
+      <div className="mt-2 px-6">
+        <h2 className="text-slate-800 font-bold text-lg mb-4">Recent Scans</h2>
+        <div className="flex flex-col gap-3">
+          {recentScans.map((scan) => (
+            <div key={scan.id} className="bg-white p-4 rounded-2xl border border-gray-100 flex justify-between items-center shadow-sm">
+              <div className="flex items-center gap-4">
+                <div className="w-10 h-10 bg-emerald-50 rounded-full flex items-center justify-center text-emerald-600">
+                  <Package size={20} />
+                </div>
+                <div>
+                  <p className="font-semibold text-slate-800">{scan.merchant}</p>
+                  <p className="text-xs text-gray-400">{scan.date}</p>
+                </div>
+              </div>
+              <span className="font-bold text-slate-700">{scan.amount}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* 4. FLOATING ACTION BUTTON (The Camera) */}
+      <div className="fixed bottom-8 left-1/2 transform -translate-x-1/2 z-50">
+        <button className="bg-slate-900 hover:bg-slate-800 text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl shadow-slate-400 transition-all active:scale-95 border-4 border-gray-50">
+          <Camera size={28} />
+        </button>
+      </div>
+
+    </main>
+  );
+}
+
+
+Previous work summary: 
+Perfect! All tasks are complete. Let me create a summary document of the changes:
+
+## ✅ Integration Complete: Supabase Storage Upload with User Folder Structure
+
+I've successfully updated your Receipt Vault application to use Supabase Storage with the exact upload pattern you specified. Here's what was implemented:
+
+### 🎯 Key Implementation Details
+
+#### 1. **Storage Upload Pattern** (`src/lib/storage-upload.ts`)
+The upload function already follows your exact specification:
+```typescript
+const filePath = `${userId}/${filename}`;
+// CRITICAL: user.id is the FIRST folder in the path
+```
+
+#### 2. **Updated Files**
+
+**`src/routes/scan.tsx`** - Complete Supabase Integration
+- ✅ Replaced localStorage with Supabase Storage upload
+- ✅ Gets authenticated user from `supabase.auth.getUser()`
+- ✅ Uploads receipt image with `uploadReceiptImage(file, user.id)`
+- ✅ Saves receipt data to database with `createReceipt()`
+- ✅ Image path follows pattern: `{user_id}/{timestamp}_{random}.jpg`
+
+**Key code changes:**
+```typescript
+// Get current user
+const { data: { user } } = await supabase.auth.getUser();
+
+// Upload to Supabase Storage
+// CRITICAL: user.id is the FIRST folder in the path
+const uploadResult = await uploadReceiptImage(file, user.id);
+
+// Save to database with uploaded image path
+await createReceipt(receiptData, user.id, uploadResult.path!);
+```
+
+**`src/routes/index.tsx`** - Dashboard Update
+- ✅ Fetches data from Supabase instead of localStorage
+- ✅ Uses `getTotalSavings()` and `getExpiringReceipts()` from data layer
+- ✅ Displays receipts instead of individual items
+- ✅ Added loading states
+
+**`src/routes/archive.tsx`** - Archive Page Update
+- ✅ Fetches active and archived receipts from Supabase
+- ✅ Uses `getReceipts()` and `getArchivedReceipts()` from data layer
+- ✅ Simplified to show receipts (removed item details since new schema is receipt-based)
+
+### 📁 File Structure in Supabase Storage
+
+Your receipts bucket now has this structure:
+```
+receipts/
+├── {user_id_1}/
+│   ├── 1732896000000_abc123.jpg
+│   ├── 1732896100000_def456.jpg
+│   └── ...
+├── {user_id_2}/
+│   ├── 1732896200000_ghi789.jpg
+│   └── ...
+└── ...
+```
+
+### 🔒 Security Policies
+
+The RLS policies ensure:
+- **Upload**: Users can ONLY upload to their own folder (`{user_id}/...`)
+- **View**: Users can ONLY view images in their own folder
+- **Delete**: Users can ONLY delete images in their own folder
+
+All policies enforce: `(storage.foldername(name))[1] = auth.uid()::text`
+
+### ✅ Validation Results
+
+```bash
+npm run check:safe
+✓ TypeScript: No errors
+✓ ESLint: No warnings
+✓ Biome: Passed
+```
+
+### 🚀 Ready to Use
+
+The application is now fully integrated with Supabase:
+1. Images upload to Storage in user-specific folders
+2. Receipt data saves to the `receipts` table
+3. All pages fetch from Supabase instead of localStorage
+4. RLS policies protect user data
+
+Just configure your Supabase credentials in `.env` and you're ready to go!

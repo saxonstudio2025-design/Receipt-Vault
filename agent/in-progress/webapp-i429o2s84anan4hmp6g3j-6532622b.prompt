@@ -1,0 +1,54 @@
+
+You now have project files in the /home/user/vite-template directory. This is a continuation of your previous work - you should continue developing from the code you've already written.
+
+Please first review the existing code files to understand the current state of the project, then directly modify or extend the corresponding code based on the user's new requirements.
+
+Please start writing code immediately without asking the user any further questions. If you need to create new files or modify existing files, please proceed directly. Your goal is to complete all necessary code changes according to the user's requirements to make the project run properly.
+
+User requirement: 
+// Inside your POST function, before calling OpenAI
+const { data: user } = await supabase.auth.getUser();
+
+// 1. Check user status
+const { data: profile } = await supabase
+  .from('users_public') // You might need to create a public profile table linked to auth.users
+  .select('is_pro, scans_this_month')
+  .eq('id', user.id)
+  .single();
+
+// 2. The Gatekeeper Logic
+if (!profile.is_pro && profile.scans_this_month >= 5) {
+  return NextResponse.json(
+    { error: 'LIMIT_REACHED', message: 'You have used your 5 free scans.' }, 
+    { status: 403 }
+  );
+}
+
+// 3. If allowed, increment the counter
+await supabase.rpc('increment_scans', { user_id: user.id });
+
+// ... proceed with AI analysis ...
+
+
+Previous work summary: 
+## ✅ Migration Created
+
+I've created a new migration file at:
+
+**`supabase/migrations/20251129000002_add_subscription_columns.sql`**
+
+### What it does:
+
+This migration adds three columns to the `auth.users` table to track subscription status:
+
+1. **`is_pro`** (BOOLEAN, default: `false`) - Tracks whether the user has a pro subscription
+2. **`stripe_customer_id`** (TEXT) - Stores the Stripe customer ID for payment processing
+3. **`scans_this_month`** (INT, default: `0`) - Tracks the number of receipt scans this month
+
+### Migration Details:
+
+- **File**: `20251129000002_add_subscription_columns.sql`
+- **Location**: `/home/user/vite-template/supabase/migrations/`
+- **Timestamp**: `20251129000002` (follows your existing migration naming pattern)
+
+The SQL matches exactly what you requested, adding the columns directly to the `auth.users` table with the appropriate defaults.

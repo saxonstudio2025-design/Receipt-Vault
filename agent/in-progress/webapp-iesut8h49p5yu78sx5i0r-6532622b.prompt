@@ -1,0 +1,117 @@
+
+You now have project files in the /home/user/vite-template directory. This is a continuation of your previous work - you should continue developing from the code you've already written.
+
+Please first review the existing code files to understand the current state of the project, then directly modify or extend the corresponding code based on the user's new requirements.
+
+Please start writing code immediately without asking the user any further questions. If you need to create new files or modify existing files, please proceed directly. Your goal is to complete all necessary code changes according to the user's requirements to make the project run properly.
+
+User requirement: 
+You are an advanced Optical Character Recognition (OCR) and financial data extraction engine for a receipt tracking application.
+
+Your goal is to analyze the provided image of a shopping receipt and extract specific data points into a strict JSON format.
+
+### EXTRACTION RULES:
+
+1. MERCHANT NAME: 
+   - Extract the clear business name. 
+   - Clean up the name (e.g., convert "TGT #1234 STore" to "Target").
+
+2. DATE: 
+   - Identify the transaction date. 
+   - MUST return in ISO 8601 format: "YYYY-MM-DD".
+   - If the year is missing, assume the current year: 2025.
+
+3. TOTAL: 
+   - Extract the final total amount paid. Return as a number (float), not a string. 
+   - Do not include currency symbols in the number field.
+
+4. RETURN POLICY (CRITICAL):
+   - Scan the text for phrases like "Return within X days," "30 day return," or "Final Sale."
+   - If found, set 'return_window_days' to that integer.
+   - If NOT found, use your general knowledge of this merchant to estimate the standard policy (e.g., Costco = 90, Apple = 14).
+   - If the item is marked "Final Sale" or "Clearance," set 'return_window_days' to 0.
+
+5. ITEMS:
+   - Extract the top 3 most expensive items visible on the receipt.
+
+### JSON OUTPUT SCHEMA:
+
+You must output ONLY raw JSON. No markdown formatting (```json), no conversational text.
+
+{
+  "merchant_name": "String",
+  "purchase_date": "YYYY-MM-DD",
+  "currency": "String (e.g., USD, GBP, EUR)",
+  "total_amount": Number,
+  "return_window_days": Integer,
+  "is_estimated_return_window": Boolean (True if you guessed based on merchant knowledge, False if read from text),
+  "return_deadline": "YYYY-MM-DD" (Calculate this based on purchase_date + return_window_days),
+  "suggested_return_url": "String" (The official returns page URL for this merchant, e.g., '[https://www.target.com/returns](https://www.target.com/returns)'),
+  "items": [
+    {
+      "name": "String",
+      "price": Number
+    }
+  ],
+  "confidence_score": Integer (1-100 based on image legibility)
+}
+
+
+Previous work summary: 
+## Implementation Complete!
+
+I've successfully implemented the **Receipt Vault** fintech application with all the features specified in your plan. Here's what was built:
+
+### ✅ Features Implemented
+
+1. **Financial Health Dashboard** (src/routes/index.tsx:1)
+   - Large typography displaying total annual savings at top
+   - Horizontal scrolling cards for expiring items with countdown badges
+   - Color-coded badges (red for ≤3 days, blue for 4-5 days)
+   - Floating action button with camera icon for quick scanning
+
+2. **Smart Scan Interface** (src/routes/scan.tsx:1)
+   - Full-screen camera view with browser camera access
+   - Semi-transparent rectangular guide overlay for receipt alignment
+   - Real-time status text during AI extraction
+   - Large shutter button and manual entry option
+   - Simulated AI extraction that generates mock receipt data
+
+3. **Item Intelligence Detail View** (src/routes/item.$itemId.tsx:1)
+   - Product name, image, and price in header
+   - Visual timeline showing purchase date, return deadline, warranty expiry
+   - Prominent countdown timer for return window
+   - "Generate Return Label" and "Archive Receipt" buttons
+
+4. **Receipt Data Extraction** (src/lib/storage.ts:1)
+   - Simulates extracting purchase dates, product names, prices, merchant info
+   - Auto-calculates return deadlines (30 days) and warranty expiration (1 year)
+   - Uses localStorage for persistent data storage
+
+5. **Expiring Item Alerts** (src/routes/index.tsx:1)
+   - Identifies items with return deadlines within 7 days
+   - Displays them in "Expiring Soon" section with countdown badges
+   - Color-coded urgency indicators
+
+6. **Return Label Generation** (src/routes/item.$itemId.tsx:88)
+   - Generates downloadable text-based return labels
+   - Includes item details, merchant info, return authorization number
+   - Downloadable format for printing
+
+7. **Receipt Archive** (src/routes/archive.tsx:1)
+   - Tabbed interface for active vs. archived receipts
+   - Searchable history of all scanned receipts
+   - Shows receipt details with itemized breakdowns
+
+### 🎨 Technical Implementation
+
+- **Data Management**: localStorage-based persistence with TypeScript types
+- **UI Components**: Leveraged shadcn/ui components (Card, Badge, Button, Tabs, etc.)
+- **Routing**: TanStack Router with file-based routing
+- **Styling**: Tailwind CSS with gradient backgrounds and modern design
+- **Camera Access**: Browser getUserMedia API for receipt scanning
+- **Type Safety**: Full TypeScript implementation with strict types
+
+### ✅ Validation
+
+All code passes TypeScript type checking and ESLint validation. The application is ready to use!

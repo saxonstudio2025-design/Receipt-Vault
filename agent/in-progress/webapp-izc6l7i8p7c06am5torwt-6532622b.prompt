@@ -1,0 +1,26 @@
+Implement the complete application described in the plan response below. Focus on creating functional, well-structured code that meets all specified requirements.
+
+**IMPLEMENTATION PLAN & REQUIREMENTS:**
+<plan_response>
+# Product Brief
+
+## Goal
+Build a fintech utility web app called "Receipt Vault" that helps users track purchases, monitor return windows, and manage warranties through receipt scanning and automated alerts.
+
+## Features
+1. **Financial Health Dashboard** — Display total annual savings in large typography at the top; show horizontal scrolling cards for items with expiring return windows, each card displaying product photo, countdown badge (e.g., "3 Days Left" in red), and "Return Now" action button; include floating action button with camera icon for receipt scanning.
+
+2. **Smart Scan Interface** — Provide full-screen camera view with semi-transparent rectangular guide overlay for receipt alignment; display real-time status text ("Hold steady. AI is extracting dates..."); include large shutter button and "Manual Entry" text link for alternative input.
+
+3. **Item Intelligence Detail View** — Show product name and image in header; display visual timeline graphic illustrating purchase date, return deadline, and warranty expiry; show prominent countdown timer for return window; provide two primary action buttons: "Generate Return Label" and "Archive Receipt."
+
+4. **Receipt Data Extraction** — Extract purchase date, product names, prices, and merchant information from scanned receipts; calculate return deadlines and warranty expiration dates automatically; use the platform-hosted persistent database to store receipt and product data.
+
+5. **Expiring Item Alerts** — Identify items approaching return deadline; surface expiring items in dashboard's "Expiring Soon" section; display countdown badges showing days remaining.
+
+6. **Return Label Generation** — Generate printable return labels for items within return window; provide downloadable or printable format.
+
+7. **Receipt Archive** — Allow users to archive receipts after return window expires; maintain searchable history of all scanned receipts.
+
+**P.S.** We've adapted this to work as a web application with camera access through the browser.
+</plan_response>

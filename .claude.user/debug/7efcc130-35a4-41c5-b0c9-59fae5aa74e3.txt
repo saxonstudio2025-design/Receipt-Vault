@@ -1,0 +1,948 @@
+2025-11-29T20:16:15.673Z [DEBUG] Watching for changes in setting files /home/user/.claude/settings.json, /home/user/vite-template/.claude/settings.json...
+2025-11-29T20:16:15.693Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2025-11-29T20:16:15.693Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2025-11-29T20:16:15.693Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2025-11-29T20:16:15.693Z [DEBUG] [LSP SERVER MANAGER] initialize() called
+2025-11-29T20:16:15.693Z [DEBUG] [LSP SERVER MANAGER] Calling getAllLspServers()
+2025-11-29T20:16:15.696Z [DEBUG] Writing to temp file: /home/user/.claude/settings.json.tmp.909.1764447375696
+2025-11-29T20:16:15.696Z [DEBUG] Preserving file permissions: 100644
+2025-11-29T20:16:15.699Z [DEBUG] Temp file written successfully, size: 50 bytes
+2025-11-29T20:16:15.699Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:16:15.699Z [DEBUG] Renaming /home/user/.claude/settings.json.tmp.909.1764447375696 to /home/user/.claude/settings.json
+2025-11-29T20:16:15.699Z [DEBUG] File /home/user/.claude/settings.json written atomically
+2025-11-29T20:16:15.703Z [DEBUG] Writing to temp file: /home/user/.claude.json.tmp.909.1764447375703
+2025-11-29T20:16:15.703Z [DEBUG] Preserving file permissions: 100644
+2025-11-29T20:16:15.705Z [DEBUG] Temp file written successfully, size: 374 bytes
+2025-11-29T20:16:15.705Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:16:15.705Z [DEBUG] Renaming /home/user/.claude.json.tmp.909.1764447375703 to /home/user/.claude.json
+2025-11-29T20:16:15.705Z [DEBUG] File /home/user/.claude.json written atomically
+2025-11-29T20:16:15.708Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2025-11-29T20:16:15.716Z [DEBUG] Total LSP servers loaded: 0
+2025-11-29T20:16:15.717Z [DEBUG] Writing to temp file: /home/user/.claude.json.tmp.909.1764447375717
+2025-11-29T20:16:15.717Z [DEBUG] Preserving file permissions: 100644
+2025-11-29T20:16:15.719Z [DEBUG] Temp file written successfully, size: 374 bytes
+2025-11-29T20:16:15.719Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:16:15.719Z [DEBUG] Renaming /home/user/.claude.json.tmp.909.1764447375717 to /home/user/.claude.json
+2025-11-29T20:16:15.719Z [DEBUG] File /home/user/.claude.json written atomically
+2025-11-29T20:16:15.719Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2025-11-29T20:16:15.719Z [DEBUG] LSP manager initialized with 0 servers
+2025-11-29T20:16:15.719Z [DEBUG] LSP server manager initialized successfully
+2025-11-29T20:16:15.720Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2025-11-29T20:16:15.751Z [DEBUG] Loading skills from directories: managed=/etc/claude-code/.claude/skills, user=/home/user/.claude/skills, project=/home/user/vite-template/.claude/skills
+2025-11-29T20:16:15.752Z [DEBUG] >>>>> getPluginSkills CALLED <<<<<
+2025-11-29T20:16:15.842Z [DEBUG] Creating shell snapshot for bash (/bin/bash)
+2025-11-29T20:16:15.842Z [DEBUG] Looking for shell config file: /home/user/.bashrc
+2025-11-29T20:16:15.842Z [DEBUG] Snapshots directory: /home/user/.claude/shell-snapshots
+2025-11-29T20:16:15.844Z [DEBUG] Creating snapshot at: /home/user/.claude/shell-snapshots/snapshot-bash-1764447375842-judxe6.sh
+2025-11-29T20:16:15.844Z [DEBUG] Shell binary exists: true
+2025-11-29T20:16:15.844Z [DEBUG] Execution timeout: 10000ms
+2025-11-29T20:16:15.849Z [DEBUG] Writing to temp file: /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447375849
+2025-11-29T20:16:15.850Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-11-29T20:16:15.850Z [DEBUG] Renaming /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447375849 to /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json
+2025-11-29T20:16:15.851Z [DEBUG] File /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json written atomically
+2025-11-29T20:16:15.853Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2025-11-29T20:16:15.853Z [DEBUG] Total plugin skills loaded: 0
+2025-11-29T20:16:15.853Z [DEBUG] Total plugin commands loaded: 0
+2025-11-29T20:16:15.853Z [DEBUG] Registered 0 hooks from 0 plugins
+2025-11-29T20:16:15.872Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2025-11-29T20:16:15.877Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2025-11-29T20:16:15.897Z [DEBUG] Git remote URL: null
+2025-11-29T20:16:15.897Z [DEBUG] No git remote URL found
+2025-11-29T20:16:15.897Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2025-11-29T20:16:15.907Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=/usr/local/lib/node_modules/@anthropic-ai/claude-code/vendor/ripgrep/x64-linux/rg)
+2025-11-29T20:16:15.908Z [DEBUG] Shell snapshot created successfully (1685 bytes)
+2025-11-29T20:16:15.940Z [DEBUG] Total plugin agents loaded: 0
+2025-11-29T20:16:15.976Z [DEBUG] Getting matching hook commands for SessionStart with query: startup
+2025-11-29T20:16:15.976Z [DEBUG] Found 3 hook matchers in settings
+2025-11-29T20:16:15.976Z [DEBUG] Matched 2 unique hooks for query "startup" (2 before deduplication)
+2025-11-29T20:16:16.018Z [DEBUG] Getting matching hook commands for SubagentStart with query: Explore
+2025-11-29T20:16:16.018Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:16:16.018Z [DEBUG] Matched 0 unique hooks for query "Explore" (0 before deduplication)
+2025-11-29T20:16:16.024Z [DEBUG] Writing to temp file: /home/user/.claude.json.tmp.909.1764447376024
+2025-11-29T20:16:16.024Z [DEBUG] Preserving file permissions: 100644
+2025-11-29T20:16:16.026Z [DEBUG] Temp file written successfully, size: 374 bytes
+2025-11-29T20:16:16.026Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:16:16.026Z [DEBUG] Renaming /home/user/.claude.json.tmp.909.1764447376024 to /home/user/.claude.json
+2025-11-29T20:16:16.026Z [DEBUG] File /home/user/.claude.json written atomically
+2025-11-29T20:16:16.069Z [DEBUG] Getting matching hook commands for SubagentStart with query: Plan
+2025-11-29T20:16:16.069Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:16:16.069Z [DEBUG] Matched 0 unique hooks for query "Plan" (0 before deduplication)
+2025-11-29T20:16:16.077Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:16:16.079Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:16:16.084Z [DEBUG] Total plugin output styles loaded: 0
+2025-11-29T20:16:16.101Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:16:16.101Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:16:16.102Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:16:16.102Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:16:16.104Z [DEBUG] Writing to temp file: /home/user/.claude.json.tmp.909.1764447376104
+2025-11-29T20:16:16.104Z [DEBUG] Preserving file permissions: 100644
+2025-11-29T20:16:16.105Z [DEBUG] Temp file written successfully, size: 374 bytes
+2025-11-29T20:16:16.105Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:16:16.105Z [DEBUG] Renaming /home/user/.claude.json.tmp.909.1764447376104 to /home/user/.claude.json
+2025-11-29T20:16:16.106Z [DEBUG] File /home/user/.claude.json written atomically
+2025-11-29T20:16:16.107Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-11-29T20:16:16.107Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:16:16.107Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-11-29T20:16:16.116Z [DEBUG] Slash commands included in SlashCommand tool:
+2025-11-29T20:16:16.117Z [DEBUG] Skills and commands included in Skill tool:
+2025-11-29T20:16:16.676Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:16:17.363Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:16:17.585Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:16:19.871Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2025-11-29T20:16:19.871Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:16:19.871Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-11-29T20:16:21.781Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-11-29T20:16:21.781Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-11-29T20:16:21.781Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2025-11-29T20:16:21.781Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:16:21.781Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:16:21.781Z [DEBUG] executePreToolHooks called for tool: Read
+2025-11-29T20:16:21.782Z [DEBUG] executePreToolHooks called for tool: Read
+2025-11-29T20:16:21.782Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2025-11-29T20:16:21.782Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:16:21.782Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-11-29T20:16:21.782Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2025-11-29T20:16:21.782Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:16:21.782Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:16:21.782Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2025-11-29T20:16:21.782Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:16:21.782Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:16:21.809Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2025-11-29T20:16:21.809Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:16:21.809Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:16:21.809Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2025-11-29T20:16:21.809Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:16:21.809Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:16:21.813Z [DEBUG] No session environment scripts found
+2025-11-29T20:16:21.854Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2025-11-29T20:16:21.854Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:16:21.854Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:16:21.912Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2025-11-29T20:16:21.912Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:16:21.912Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-11-29T20:16:21.920Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:16:21.920Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:16:21.920Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:16:21.920Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:16:22.394Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:16:23.291Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:16:24.785Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2025-11-29T20:16:24.785Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:16:24.785Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-11-29T20:16:26.335Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-11-29T20:16:26.335Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-11-29T20:16:26.335Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2025-11-29T20:16:26.335Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:16:26.335Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-11-29T20:16:26.335Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2025-11-29T20:16:26.335Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:16:26.335Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-11-29T20:16:26.335Z [DEBUG] executePreToolHooks called for tool: Read
+2025-11-29T20:16:26.335Z [DEBUG] executePreToolHooks called for tool: Read
+2025-11-29T20:16:26.335Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2025-11-29T20:16:26.335Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:16:26.335Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:16:26.335Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2025-11-29T20:16:26.335Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:16:26.335Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:16:26.347Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2025-11-29T20:16:26.347Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:16:26.348Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:16:26.348Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2025-11-29T20:16:26.348Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:16:26.348Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:16:26.460Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2025-11-29T20:16:26.460Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:16:26.460Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-11-29T20:16:26.465Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2025-11-29T20:16:26.465Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:16:26.465Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-11-29T20:16:26.475Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:16:26.475Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:16:26.475Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:16:26.475Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:16:28.676Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:16:30.734Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-11-29T20:16:30.734Z [DEBUG] executePreToolHooks called for tool: Read
+2025-11-29T20:16:30.734Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2025-11-29T20:16:30.734Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:16:30.734Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-11-29T20:16:30.734Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2025-11-29T20:16:30.734Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:16:30.734Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:16:30.741Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2025-11-29T20:16:30.741Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:16:30.741Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:16:30.853Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2025-11-29T20:16:30.853Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:16:30.853Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-11-29T20:16:30.861Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:16:30.861Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:16:30.861Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:16:30.861Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:16:32.221Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:16:40.821Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2025-11-29T20:16:40.821Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2025-11-29T20:16:40.821Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:16:40.821Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:16:40.822Z [DEBUG] Writing to temp file: /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447400822
+2025-11-29T20:16:40.822Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:16:40.823Z [DEBUG] Temp file written successfully, size: 1631 bytes
+2025-11-29T20:16:40.823Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:16:40.823Z [DEBUG] Renaming /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447400822 to /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json
+2025-11-29T20:16:40.823Z [DEBUG] File /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json written atomically
+2025-11-29T20:16:40.823Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2025-11-29T20:16:40.823Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:16:40.823Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:16:40.831Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:16:40.831Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:16:40.831Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:16:40.831Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:16:42.239Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:17:02.152Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2025-11-29T20:17:02.152Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2025-11-29T20:17:02.152Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:17:02.152Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:17:02.153Z [DEBUG] Writing to temp file: /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447422153
+2025-11-29T20:17:02.153Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:17:02.154Z [DEBUG] Temp file written successfully, size: 1635 bytes
+2025-11-29T20:17:02.154Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:17:02.155Z [DEBUG] Renaming /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447422153 to /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json
+2025-11-29T20:17:02.155Z [DEBUG] File /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json written atomically
+2025-11-29T20:17:02.155Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2025-11-29T20:17:02.155Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:17:02.155Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:17:02.165Z [DEBUG] executePreToolHooks called for tool: Task
+2025-11-29T20:17:02.165Z [DEBUG] Getting matching hook commands for PreToolUse with query: Task
+2025-11-29T20:17:02.165Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:17:02.165Z [DEBUG] Matched 0 unique hooks for query "Task" (0 before deduplication)
+2025-11-29T20:17:02.173Z [DEBUG] Getting matching hook commands for SubagentStart with query: data-layer-generation
+2025-11-29T20:17:02.173Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:17:02.173Z [DEBUG] Matched 0 unique hooks for query "data-layer-generation" (0 before deduplication)
+2025-11-29T20:17:03.525Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:17:07.241Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-11-29T20:17:07.241Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-11-29T20:17:07.241Z [DEBUG] executePreToolHooks called for tool: Read
+2025-11-29T20:17:07.241Z [DEBUG] executePreToolHooks called for tool: Read
+2025-11-29T20:17:07.241Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2025-11-29T20:17:07.241Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:17:07.241Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-11-29T20:17:07.241Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2025-11-29T20:17:07.241Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:17:07.241Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-11-29T20:17:07.241Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2025-11-29T20:17:07.241Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:17:07.241Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:17:07.241Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2025-11-29T20:17:07.241Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:17:07.241Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:17:07.255Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2025-11-29T20:17:07.255Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:17:07.256Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:17:07.256Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2025-11-29T20:17:07.256Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:17:07.256Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:17:07.366Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2025-11-29T20:17:07.366Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:17:07.366Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-11-29T20:17:07.386Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2025-11-29T20:17:07.386Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:17:07.386Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-11-29T20:17:09.562Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:17:11.421Z [DEBUG] executePreToolHooks called for tool: Read
+2025-11-29T20:17:11.421Z [DEBUG] executePreToolHooks called for tool: Read
+2025-11-29T20:17:11.421Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2025-11-29T20:17:11.421Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:17:11.421Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:17:11.421Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2025-11-29T20:17:11.421Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:17:11.421Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:17:11.425Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2025-11-29T20:17:11.425Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:17:11.425Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:17:11.425Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2025-11-29T20:17:11.425Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:17:11.425Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:17:12.948Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:17:16.419Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-11-29T20:17:16.419Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2025-11-29T20:17:16.419Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:17:16.419Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:17:16.445Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2025-11-29T20:17:16.445Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:17:16.445Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:17:16.454Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-11-29T20:17:16.454Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2025-11-29T20:17:16.454Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:17:16.454Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:17:16.925Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:17:17.065Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:17:17.258Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2025-11-29T20:17:17.258Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:17:17.258Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:17:17.767Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:17:18.827Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:17:36.410Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2025-11-29T20:17:36.410Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:17:36.410Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-11-29T20:17:36.411Z [DEBUG] Getting matching hook commands for PostToolUse with query: Task
+2025-11-29T20:17:36.411Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:17:36.411Z [DEBUG] Matched 1 unique hooks for query "Task" (1 before deduplication)
+2025-11-29T20:17:36.442Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:17:36.451Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:17:36.451Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:17:36.451Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:17:36.451Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:17:37.766Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:17:40.973Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-11-29T20:17:40.973Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-11-29T20:17:40.973Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2025-11-29T20:17:40.973Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:17:40.973Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:17:40.973Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2025-11-29T20:17:40.973Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:17:40.973Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-11-29T20:17:41.006Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2025-11-29T20:17:41.006Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:17:41.006Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:17:41.117Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2025-11-29T20:17:41.117Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:17:41.117Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-11-29T20:17:41.125Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:17:41.126Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:17:41.126Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:17:41.126Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:17:41.458Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:17:42.278Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:17:49.873Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2025-11-29T20:17:49.873Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2025-11-29T20:17:49.873Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:17:49.873Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:17:49.874Z [DEBUG] Writing to temp file: /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447469874
+2025-11-29T20:17:49.874Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:17:49.875Z [DEBUG] Temp file written successfully, size: 1621 bytes
+2025-11-29T20:17:49.875Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:17:49.875Z [DEBUG] Renaming /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447469874 to /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json
+2025-11-29T20:17:49.876Z [DEBUG] File /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json written atomically
+2025-11-29T20:17:49.876Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2025-11-29T20:17:49.876Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:17:49.876Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:17:49.886Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:17:49.886Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:17:49.886Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:17:49.886Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:17:51.045Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:18:07.478Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-11-29T20:18:07.478Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2025-11-29T20:18:07.478Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:18:07.478Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:18:07.885Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:18:07.969Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2025-11-29T20:18:07.969Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:18:07.969Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:18:07.979Z [DEBUG] executePreToolHooks called for tool: Write
+2025-11-29T20:18:07.979Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2025-11-29T20:18:07.979Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:18:07.979Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2025-11-29T20:18:08.390Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:18:08.995Z [DEBUG] rg error (signal=undefined, code=ABORT_ERR, stderr: ), 8206 results
+2025-11-29T20:18:09.012Z [DEBUG] Writing to temp file: /home/user/vite-template/supabase/migrations/20251129000000_create_receipts_table.sql.tmp.909.1764447489012
+2025-11-29T20:18:09.059Z [DEBUG] Temp file written successfully, size: 2592 bytes
+2025-11-29T20:18:09.059Z [DEBUG] Renaming /home/user/vite-template/supabase/migrations/20251129000000_create_receipts_table.sql.tmp.909.1764447489012 to /home/user/vite-template/supabase/migrations/20251129000000_create_receipts_table.sql
+2025-11-29T20:18:09.059Z [DEBUG] File /home/user/vite-template/supabase/migrations/20251129000000_create_receipts_table.sql written atomically
+2025-11-29T20:18:09.061Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2025-11-29T20:18:09.061Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:18:09.061Z [DEBUG] Matched 1 unique hooks for query "Write" (1 before deduplication)
+2025-11-29T20:18:16.020Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:18:16.034Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:18:16.034Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:18:16.034Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:18:16.034Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:18:17.403Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:18:24.214Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2025-11-29T20:18:24.214Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2025-11-29T20:18:24.214Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:18:24.214Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:18:24.215Z [DEBUG] Writing to temp file: /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447504215
+2025-11-29T20:18:24.215Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:18:24.217Z [DEBUG] Temp file written successfully, size: 1623 bytes
+2025-11-29T20:18:24.217Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:18:24.217Z [DEBUG] Renaming /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447504215 to /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json
+2025-11-29T20:18:24.217Z [DEBUG] File /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json written atomically
+2025-11-29T20:18:24.217Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2025-11-29T20:18:24.217Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:18:24.217Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:18:24.225Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-11-29T20:18:24.225Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2025-11-29T20:18:24.225Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:18:24.225Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:18:24.681Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:18:27.731Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2025-11-29T20:18:27.731Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:18:27.731Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:18:27.741Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:18:27.741Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:18:27.741Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:18:27.741Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:18:28.148Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:18:29.196Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:18:36.155Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2025-11-29T20:18:36.155Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2025-11-29T20:18:36.155Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:18:36.155Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:18:36.156Z [DEBUG] Writing to temp file: /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447516156
+2025-11-29T20:18:36.156Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:18:36.157Z [DEBUG] Temp file written successfully, size: 1625 bytes
+2025-11-29T20:18:36.157Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:18:36.157Z [DEBUG] Renaming /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447516156 to /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json
+2025-11-29T20:18:36.157Z [DEBUG] File /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json written atomically
+2025-11-29T20:18:36.158Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2025-11-29T20:18:36.158Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:18:36.158Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:18:36.166Z [DEBUG] executePreToolHooks called for tool: Write
+2025-11-29T20:18:36.166Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2025-11-29T20:18:36.166Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:18:36.166Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2025-11-29T20:18:36.167Z [DEBUG] Writing to temp file: /home/user/vite-template/src/lib/supabase.ts.tmp.909.1764447516166
+2025-11-29T20:18:36.168Z [DEBUG] Temp file written successfully, size: 797 bytes
+2025-11-29T20:18:36.168Z [DEBUG] Renaming /home/user/vite-template/src/lib/supabase.ts.tmp.909.1764447516166 to /home/user/vite-template/src/lib/supabase.ts
+2025-11-29T20:18:36.168Z [DEBUG] File /home/user/vite-template/src/lib/supabase.ts written atomically
+2025-11-29T20:18:36.169Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2025-11-29T20:18:36.169Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:18:36.169Z [DEBUG] Matched 1 unique hooks for query "Write" (1 before deduplication)
+2025-11-29T20:18:38.137Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:18:38.147Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:18:38.147Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:18:38.147Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:18:38.147Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:18:40.004Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:18:46.276Z [DEBUG] executePreToolHooks called for tool: Write
+2025-11-29T20:18:46.276Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2025-11-29T20:18:46.276Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:18:46.276Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2025-11-29T20:18:46.276Z [DEBUG] Writing to temp file: /home/user/vite-template/src/lib/database.types.ts.tmp.909.1764447526276
+2025-11-29T20:18:46.278Z [DEBUG] Temp file written successfully, size: 2103 bytes
+2025-11-29T20:18:46.278Z [DEBUG] Renaming /home/user/vite-template/src/lib/database.types.ts.tmp.909.1764447526276 to /home/user/vite-template/src/lib/database.types.ts
+2025-11-29T20:18:46.278Z [DEBUG] File /home/user/vite-template/src/lib/database.types.ts written atomically
+2025-11-29T20:18:46.279Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2025-11-29T20:18:46.279Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:18:46.279Z [DEBUG] Matched 1 unique hooks for query "Write" (1 before deduplication)
+2025-11-29T20:18:51.068Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:18:51.076Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:18:51.076Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:18:51.076Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:18:51.076Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:18:52.632Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:19:08.385Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2025-11-29T20:19:08.385Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2025-11-29T20:19:08.385Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:19:08.385Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:19:08.385Z [DEBUG] Writing to temp file: /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447548385
+2025-11-29T20:19:08.385Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:19:08.387Z [DEBUG] Temp file written successfully, size: 1627 bytes
+2025-11-29T20:19:08.387Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:19:08.387Z [DEBUG] Renaming /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447548385 to /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json
+2025-11-29T20:19:08.387Z [DEBUG] File /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json written atomically
+2025-11-29T20:19:08.388Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2025-11-29T20:19:08.388Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:19:08.388Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:19:08.399Z [DEBUG] executePreToolHooks called for tool: Edit
+2025-11-29T20:19:08.399Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2025-11-29T20:19:08.399Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:19:08.399Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2025-11-29T20:19:08.404Z [DEBUG] Writing to temp file: /home/user/vite-template/src/lib/types.ts.tmp.909.1764447548404
+2025-11-29T20:19:08.404Z [DEBUG] Preserving file permissions: 100644
+2025-11-29T20:19:08.406Z [DEBUG] Temp file written successfully, size: 2258 bytes
+2025-11-29T20:19:08.406Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:19:08.406Z [DEBUG] Renaming /home/user/vite-template/src/lib/types.ts.tmp.909.1764447548404 to /home/user/vite-template/src/lib/types.ts
+2025-11-29T20:19:08.406Z [DEBUG] File /home/user/vite-template/src/lib/types.ts written atomically
+2025-11-29T20:19:08.408Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2025-11-29T20:19:08.408Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:19:08.408Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2025-11-29T20:19:10.450Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:19:10.461Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:19:10.461Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:19:10.462Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:19:10.462Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:19:11.759Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:19:21.035Z [DEBUG] executePreToolHooks called for tool: Edit
+2025-11-29T20:19:21.035Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2025-11-29T20:19:21.035Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:19:21.035Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2025-11-29T20:19:21.037Z [DEBUG] Writing to temp file: /home/user/vite-template/src/lib/types.ts.tmp.909.1764447561037
+2025-11-29T20:19:21.037Z [DEBUG] Preserving file permissions: 100644
+2025-11-29T20:19:21.039Z [DEBUG] Temp file written successfully, size: 2249 bytes
+2025-11-29T20:19:21.039Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:19:21.039Z [DEBUG] Renaming /home/user/vite-template/src/lib/types.ts.tmp.909.1764447561037 to /home/user/vite-template/src/lib/types.ts
+2025-11-29T20:19:21.039Z [DEBUG] File /home/user/vite-template/src/lib/types.ts written atomically
+2025-11-29T20:19:21.040Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2025-11-29T20:19:21.040Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:19:21.040Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2025-11-29T20:19:26.020Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:19:26.029Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:19:26.029Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:19:26.029Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:19:26.029Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:19:27.353Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:19:59.235Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2025-11-29T20:19:59.235Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2025-11-29T20:19:59.235Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:19:59.235Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:19:59.235Z [DEBUG] Writing to temp file: /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447599235
+2025-11-29T20:19:59.235Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:19:59.237Z [DEBUG] Temp file written successfully, size: 1629 bytes
+2025-11-29T20:19:59.237Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:19:59.237Z [DEBUG] Renaming /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447599235 to /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json
+2025-11-29T20:19:59.237Z [DEBUG] File /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json written atomically
+2025-11-29T20:19:59.237Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2025-11-29T20:19:59.237Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:19:59.237Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:19:59.245Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-11-29T20:19:59.245Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2025-11-29T20:19:59.245Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:19:59.245Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:19:59.687Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:19:59.774Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2025-11-29T20:19:59.774Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:19:59.774Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:19:59.785Z [DEBUG] executePreToolHooks called for tool: Write
+2025-11-29T20:19:59.785Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2025-11-29T20:19:59.785Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:19:59.785Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2025-11-29T20:19:59.786Z [DEBUG] Writing to temp file: /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447599786
+2025-11-29T20:19:59.788Z [DEBUG] Temp file written successfully, size: 7950 bytes
+2025-11-29T20:19:59.788Z [DEBUG] Renaming /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447599786 to /home/user/vite-template/src/components/data/receipts.ts
+2025-11-29T20:19:59.788Z [DEBUG] File /home/user/vite-template/src/components/data/receipts.ts written atomically
+2025-11-29T20:19:59.789Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2025-11-29T20:19:59.789Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:19:59.789Z [DEBUG] Matched 1 unique hooks for query "Write" (1 before deduplication)
+2025-11-29T20:20:00.193Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:20:01.816Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:20:01.826Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:20:01.826Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:20:01.826Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:20:01.826Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:20:03.205Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:20:07.727Z [DEBUG] executePreToolHooks called for tool: Edit
+2025-11-29T20:20:07.727Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2025-11-29T20:20:07.727Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:20:07.727Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2025-11-29T20:20:07.731Z [DEBUG] Writing to temp file: /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447607731
+2025-11-29T20:20:07.731Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:20:07.734Z [DEBUG] Temp file written successfully, size: 7985 bytes
+2025-11-29T20:20:07.734Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:20:07.734Z [DEBUG] Renaming /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447607731 to /home/user/vite-template/src/components/data/receipts.ts
+2025-11-29T20:20:07.734Z [DEBUG] File /home/user/vite-template/src/components/data/receipts.ts written atomically
+2025-11-29T20:20:07.735Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2025-11-29T20:20:07.735Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:20:07.735Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2025-11-29T20:20:09.782Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:20:09.792Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:20:09.792Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:20:09.792Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:20:09.792Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:20:11.204Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:20:12.542Z [DEBUG] executePreToolHooks called for tool: Read
+2025-11-29T20:20:12.542Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2025-11-29T20:20:12.542Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:20:12.542Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:20:12.543Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2025-11-29T20:20:12.543Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:20:12.543Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:20:12.552Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:20:12.552Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:20:12.552Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:20:12.552Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:20:13.886Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:20:22.026Z [DEBUG] executePreToolHooks called for tool: Edit
+2025-11-29T20:20:22.026Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2025-11-29T20:20:22.026Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:20:22.026Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2025-11-29T20:20:22.029Z [DEBUG] Writing to temp file: /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447622029
+2025-11-29T20:20:22.029Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:20:22.031Z [DEBUG] Temp file written successfully, size: 8004 bytes
+2025-11-29T20:20:22.031Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:20:22.031Z [DEBUG] Renaming /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447622029 to /home/user/vite-template/src/components/data/receipts.ts
+2025-11-29T20:20:22.031Z [DEBUG] File /home/user/vite-template/src/components/data/receipts.ts written atomically
+2025-11-29T20:20:22.032Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2025-11-29T20:20:22.032Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:20:22.032Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2025-11-29T20:20:23.968Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:20:23.978Z [DEBUG] executePreToolHooks called for tool: Edit
+2025-11-29T20:20:23.978Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2025-11-29T20:20:23.978Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:20:23.978Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2025-11-29T20:20:23.981Z [DEBUG] Writing to temp file: /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447623981
+2025-11-29T20:20:23.981Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:20:23.983Z [DEBUG] Temp file written successfully, size: 8025 bytes
+2025-11-29T20:20:23.983Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:20:23.983Z [DEBUG] Renaming /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447623981 to /home/user/vite-template/src/components/data/receipts.ts
+2025-11-29T20:20:23.983Z [DEBUG] File /home/user/vite-template/src/components/data/receipts.ts written atomically
+2025-11-29T20:20:23.984Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2025-11-29T20:20:23.984Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:20:23.984Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2025-11-29T20:20:26.046Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:20:26.055Z [DEBUG] executePreToolHooks called for tool: Edit
+2025-11-29T20:20:26.056Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2025-11-29T20:20:26.056Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:20:26.056Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2025-11-29T20:20:26.059Z [DEBUG] Writing to temp file: /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447626059
+2025-11-29T20:20:26.059Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:20:26.060Z [DEBUG] Temp file written successfully, size: 8044 bytes
+2025-11-29T20:20:26.060Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:20:26.060Z [DEBUG] Renaming /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447626059 to /home/user/vite-template/src/components/data/receipts.ts
+2025-11-29T20:20:26.061Z [DEBUG] File /home/user/vite-template/src/components/data/receipts.ts written atomically
+2025-11-29T20:20:26.061Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2025-11-29T20:20:26.061Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:20:26.061Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2025-11-29T20:20:28.118Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:20:28.127Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:20:28.127Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:20:28.128Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:20:28.128Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:20:29.577Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:20:42.999Z [DEBUG] executePreToolHooks called for tool: Edit
+2025-11-29T20:20:42.999Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2025-11-29T20:20:42.999Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:20:43.000Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2025-11-29T20:20:43.002Z [DEBUG] Writing to temp file: /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447643002
+2025-11-29T20:20:43.002Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:20:43.003Z [DEBUG] Temp file written successfully, size: 8057 bytes
+2025-11-29T20:20:43.003Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:20:43.003Z [DEBUG] Renaming /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447643002 to /home/user/vite-template/src/components/data/receipts.ts
+2025-11-29T20:20:43.003Z [DEBUG] File /home/user/vite-template/src/components/data/receipts.ts written atomically
+2025-11-29T20:20:43.005Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2025-11-29T20:20:43.005Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:20:43.005Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2025-11-29T20:20:44.995Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:20:45.005Z [DEBUG] executePreToolHooks called for tool: Edit
+2025-11-29T20:20:45.005Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2025-11-29T20:20:45.005Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:20:45.005Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2025-11-29T20:20:45.008Z [DEBUG] Writing to temp file: /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447645008
+2025-11-29T20:20:45.008Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:20:45.010Z [DEBUG] Temp file written successfully, size: 8128 bytes
+2025-11-29T20:20:45.010Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:20:45.010Z [DEBUG] Renaming /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447645008 to /home/user/vite-template/src/components/data/receipts.ts
+2025-11-29T20:20:45.010Z [DEBUG] File /home/user/vite-template/src/components/data/receipts.ts written atomically
+2025-11-29T20:20:45.011Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2025-11-29T20:20:45.011Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:20:45.011Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2025-11-29T20:20:47.003Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:20:47.012Z [DEBUG] executePreToolHooks called for tool: Edit
+2025-11-29T20:20:47.012Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2025-11-29T20:20:47.012Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:20:47.012Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2025-11-29T20:20:47.016Z [DEBUG] Writing to temp file: /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447647016
+2025-11-29T20:20:47.016Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:20:47.017Z [DEBUG] Temp file written successfully, size: 8201 bytes
+2025-11-29T20:20:47.017Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:20:47.017Z [DEBUG] Renaming /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447647016 to /home/user/vite-template/src/components/data/receipts.ts
+2025-11-29T20:20:47.017Z [DEBUG] File /home/user/vite-template/src/components/data/receipts.ts written atomically
+2025-11-29T20:20:47.018Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2025-11-29T20:20:47.018Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:20:47.018Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2025-11-29T20:20:48.914Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:20:48.923Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:20:48.923Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:20:48.923Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:20:48.923Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:20:50.362Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:21:00.562Z [DEBUG] executePreToolHooks called for tool: Edit
+2025-11-29T20:21:00.562Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2025-11-29T20:21:00.562Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:21:00.562Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2025-11-29T20:21:00.565Z [DEBUG] Writing to temp file: /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447660565
+2025-11-29T20:21:00.565Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:21:00.566Z [DEBUG] Temp file written successfully, size: 8251 bytes
+2025-11-29T20:21:00.566Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:21:00.566Z [DEBUG] Renaming /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447660565 to /home/user/vite-template/src/components/data/receipts.ts
+2025-11-29T20:21:00.566Z [DEBUG] File /home/user/vite-template/src/components/data/receipts.ts written atomically
+2025-11-29T20:21:00.567Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2025-11-29T20:21:00.567Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:21:00.567Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2025-11-29T20:21:02.472Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:21:02.482Z [DEBUG] executePreToolHooks called for tool: Edit
+2025-11-29T20:21:02.482Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2025-11-29T20:21:02.482Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:21:02.482Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2025-11-29T20:21:02.484Z [DEBUG] Writing to temp file: /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447662484
+2025-11-29T20:21:02.484Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:21:02.486Z [DEBUG] Temp file written successfully, size: 8248 bytes
+2025-11-29T20:21:02.486Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:21:02.486Z [DEBUG] Renaming /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447662484 to /home/user/vite-template/src/components/data/receipts.ts
+2025-11-29T20:21:02.486Z [DEBUG] File /home/user/vite-template/src/components/data/receipts.ts written atomically
+2025-11-29T20:21:02.487Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2025-11-29T20:21:02.487Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:21:02.487Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2025-11-29T20:21:04.296Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:21:04.305Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:21:04.305Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:21:04.305Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:21:04.305Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:21:08.066Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:21:15.525Z [DEBUG] executePreToolHooks called for tool: Edit
+2025-11-29T20:21:15.525Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2025-11-29T20:21:15.525Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:21:15.525Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2025-11-29T20:21:15.527Z [DEBUG] Writing to temp file: /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447675527
+2025-11-29T20:21:15.527Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:21:15.528Z [DEBUG] Temp file written successfully, size: 8282 bytes
+2025-11-29T20:21:15.528Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:21:15.528Z [DEBUG] Renaming /home/user/vite-template/src/components/data/receipts.ts.tmp.909.1764447675527 to /home/user/vite-template/src/components/data/receipts.ts
+2025-11-29T20:21:15.528Z [DEBUG] File /home/user/vite-template/src/components/data/receipts.ts written atomically
+2025-11-29T20:21:15.529Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2025-11-29T20:21:15.529Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:21:15.529Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2025-11-29T20:21:15.685Z [DEBUG] Metrics opt-out check failed: No API key available
+2025-11-29T20:21:15.685Z [DEBUG] Metrics check failed, defaulting to disabled
+2025-11-29T20:21:15.685Z [DEBUG] Metrics export disabled by organization setting
+2025-11-29T20:21:20.183Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:21:20.192Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:21:20.192Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:21:20.192Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:21:20.192Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:21:22.313Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:21:32.586Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2025-11-29T20:21:32.586Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2025-11-29T20:21:32.586Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:21:32.586Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:21:32.587Z [DEBUG] Writing to temp file: /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447692587
+2025-11-29T20:21:32.588Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:21:32.590Z [DEBUG] Temp file written successfully, size: 1603 bytes
+2025-11-29T20:21:32.590Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:21:32.590Z [DEBUG] Renaming /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447692587 to /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json
+2025-11-29T20:21:32.590Z [DEBUG] File /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json written atomically
+2025-11-29T20:21:32.590Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2025-11-29T20:21:32.590Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:21:32.590Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:21:32.608Z [DEBUG] executePreToolHooks called for tool: Write
+2025-11-29T20:21:32.608Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2025-11-29T20:21:32.608Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:21:32.608Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2025-11-29T20:21:32.609Z [DEBUG] Writing to temp file: /home/user/vite-template/src/components/data/index.ts.tmp.909.1764447692609
+2025-11-29T20:21:32.610Z [DEBUG] Temp file written successfully, size: 369 bytes
+2025-11-29T20:21:32.610Z [DEBUG] Renaming /home/user/vite-template/src/components/data/index.ts.tmp.909.1764447692609 to /home/user/vite-template/src/components/data/index.ts
+2025-11-29T20:21:32.611Z [DEBUG] File /home/user/vite-template/src/components/data/index.ts written atomically
+2025-11-29T20:21:32.611Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2025-11-29T20:21:32.611Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:21:32.612Z [DEBUG] Matched 1 unique hooks for query "Write" (1 before deduplication)
+2025-11-29T20:21:37.607Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:21:37.617Z [DEBUG] executePreToolHooks called for tool: Read
+2025-11-29T20:21:37.617Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2025-11-29T20:21:37.617Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:21:37.617Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:21:37.618Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2025-11-29T20:21:37.618Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:21:37.618Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-11-29T20:21:37.630Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:21:37.630Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:21:37.630Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:21:37.630Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:21:39.261Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:22:21.837Z [DEBUG] executePreToolHooks called for tool: Edit
+2025-11-29T20:22:21.838Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2025-11-29T20:22:21.838Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:22:21.838Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2025-11-29T20:22:21.840Z [DEBUG] Writing to temp file: /home/user/vite-template/.env.example.tmp.909.1764447741840
+2025-11-29T20:22:21.840Z [DEBUG] Preserving file permissions: 100644
+2025-11-29T20:22:21.842Z [DEBUG] Temp file written successfully, size: 490 bytes
+2025-11-29T20:22:21.842Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:22:21.842Z [DEBUG] Renaming /home/user/vite-template/.env.example.tmp.909.1764447741840 to /home/user/vite-template/.env.example
+2025-11-29T20:22:21.842Z [DEBUG] File /home/user/vite-template/.env.example written atomically
+2025-11-29T20:22:21.843Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2025-11-29T20:22:21.843Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:22:21.843Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2025-11-29T20:22:27.589Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:22:27.601Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2025-11-29T20:22:27.601Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2025-11-29T20:22:27.601Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:22:27.601Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:22:27.601Z [DEBUG] Writing to temp file: /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447747601
+2025-11-29T20:22:27.601Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:22:27.603Z [DEBUG] Temp file written successfully, size: 1605 bytes
+2025-11-29T20:22:27.603Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:22:27.603Z [DEBUG] Renaming /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447747601 to /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json
+2025-11-29T20:22:27.603Z [DEBUG] File /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json written atomically
+2025-11-29T20:22:27.603Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2025-11-29T20:22:27.603Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:22:27.603Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:22:27.614Z [DEBUG] executePreToolHooks called for tool: Write
+2025-11-29T20:22:27.614Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2025-11-29T20:22:27.614Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:22:27.614Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2025-11-29T20:22:27.615Z [DEBUG] Writing to temp file: /home/user/vite-template/SUPABASE_SETUP.md.tmp.909.1764447747615
+2025-11-29T20:22:27.617Z [DEBUG] Temp file written successfully, size: 7675 bytes
+2025-11-29T20:22:27.617Z [DEBUG] Renaming /home/user/vite-template/SUPABASE_SETUP.md.tmp.909.1764447747615 to /home/user/vite-template/SUPABASE_SETUP.md
+2025-11-29T20:22:27.617Z [DEBUG] File /home/user/vite-template/SUPABASE_SETUP.md written atomically
+2025-11-29T20:22:27.617Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2025-11-29T20:22:27.617Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:22:27.617Z [DEBUG] Matched 1 unique hooks for query "Write" (1 before deduplication)
+2025-11-29T20:22:32.998Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:22:33.009Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:22:33.009Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:22:33.009Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:22:33.009Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:22:34.502Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:22:41.867Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2025-11-29T20:22:41.867Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2025-11-29T20:22:41.867Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:22:41.867Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:22:41.867Z [DEBUG] Writing to temp file: /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447761867
+2025-11-29T20:22:41.867Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:22:41.869Z [DEBUG] Temp file written successfully, size: 1607 bytes
+2025-11-29T20:22:41.869Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:22:41.869Z [DEBUG] Renaming /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447761867 to /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json
+2025-11-29T20:22:41.869Z [DEBUG] File /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json written atomically
+2025-11-29T20:22:41.869Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2025-11-29T20:22:41.869Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:22:41.869Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:22:41.881Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-11-29T20:22:41.881Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2025-11-29T20:22:41.881Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:22:41.881Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:22:42.417Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:22:48.559Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2025-11-29T20:22:48.559Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:22:48.559Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:22:48.574Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:22:48.574Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:22:48.575Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:22:48.575Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:22:49.089Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:22:50.217Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:23:48.222Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2025-11-29T20:23:48.222Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2025-11-29T20:23:48.222Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:23:48.222Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:23:48.222Z [DEBUG] Writing to temp file: /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447828222
+2025-11-29T20:23:48.222Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:23:48.224Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-11-29T20:23:48.224Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:23:48.224Z [DEBUG] Renaming /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447828222 to /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json
+2025-11-29T20:23:48.224Z [DEBUG] File /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json written atomically
+2025-11-29T20:23:48.224Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2025-11-29T20:23:48.224Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:23:48.224Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:23:48.235Z [DEBUG] executePreToolHooks called for tool: Write
+2025-11-29T20:23:48.235Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2025-11-29T20:23:48.235Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:23:48.235Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2025-11-29T20:23:48.235Z [DEBUG] Writing to temp file: /home/user/vite-template/SUPABASE_IMPLEMENTATION.md.tmp.909.1764447828235
+2025-11-29T20:23:48.237Z [DEBUG] Temp file written successfully, size: 11315 bytes
+2025-11-29T20:23:48.237Z [DEBUG] Renaming /home/user/vite-template/SUPABASE_IMPLEMENTATION.md.tmp.909.1764447828235 to /home/user/vite-template/SUPABASE_IMPLEMENTATION.md
+2025-11-29T20:23:48.237Z [DEBUG] File /home/user/vite-template/SUPABASE_IMPLEMENTATION.md written atomically
+2025-11-29T20:23:48.238Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2025-11-29T20:23:48.238Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:23:48.238Z [DEBUG] Matched 1 unique hooks for query "Write" (1 before deduplication)
+2025-11-29T20:23:53.635Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:23:53.646Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:23:53.646Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:23:53.646Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:23:53.646Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:23:55.570Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:24:47.733Z [DEBUG] executePreToolHooks called for tool: Write
+2025-11-29T20:24:47.733Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2025-11-29T20:24:47.733Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:24:47.733Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2025-11-29T20:24:47.734Z [DEBUG] Writing to temp file: /home/user/vite-template/INTEGRATION_EXAMPLE.md.tmp.909.1764447887734
+2025-11-29T20:24:47.749Z [DEBUG] Temp file written successfully, size: 13578 bytes
+2025-11-29T20:24:47.749Z [DEBUG] Renaming /home/user/vite-template/INTEGRATION_EXAMPLE.md.tmp.909.1764447887734 to /home/user/vite-template/INTEGRATION_EXAMPLE.md
+2025-11-29T20:24:47.749Z [DEBUG] File /home/user/vite-template/INTEGRATION_EXAMPLE.md written atomically
+2025-11-29T20:24:47.750Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2025-11-29T20:24:47.750Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:24:47.750Z [DEBUG] Matched 1 unique hooks for query "Write" (1 before deduplication)
+2025-11-29T20:24:52.769Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:24:52.780Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:24:52.780Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:24:52.780Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:24:52.780Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:24:54.325Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:24:57.436Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-11-29T20:24:57.436Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-11-29T20:24:57.436Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-11-29T20:24:57.436Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2025-11-29T20:24:57.436Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:24:57.437Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:24:57.437Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2025-11-29T20:24:57.437Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:24:57.437Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:24:57.437Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2025-11-29T20:24:57.437Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:24:57.437Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:24:57.464Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2025-11-29T20:24:57.464Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:24:57.464Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:24:57.474Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2025-11-29T20:24:57.474Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:24:57.474Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:24:57.486Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2025-11-29T20:24:57.486Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:24:57.486Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:24:57.499Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:24:57.499Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:24:57.499Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:24:57.499Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:24:57.910Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:24:57.941Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:24:58.048Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:24:58.929Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:25:00.432Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-11-29T20:25:00.432Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2025-11-29T20:25:00.432Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:25:00.432Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:25:00.861Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:25:06.235Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2025-11-29T20:25:06.235Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:25:06.235Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-11-29T20:25:06.248Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:25:06.248Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:25:06.248Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:25:06.248Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:25:06.708Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:25:07.734Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:26:15.685Z [DEBUG] Metrics opt-out check failed: No API key available
+2025-11-29T20:26:15.685Z [DEBUG] Metrics check failed, defaulting to disabled
+2025-11-29T20:26:15.685Z [DEBUG] Metrics export disabled by organization setting
+2025-11-29T20:26:16.409Z [DEBUG] executePreToolHooks called for tool: Write
+2025-11-29T20:26:16.409Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2025-11-29T20:26:16.409Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:26:16.409Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2025-11-29T20:26:16.410Z [DEBUG] Writing to temp file: /home/user/vite-template/SUPABASE_COMPLETION_SUMMARY.md.tmp.909.1764447976410
+2025-11-29T20:26:16.424Z [DEBUG] Temp file written successfully, size: 12792 bytes
+2025-11-29T20:26:16.424Z [DEBUG] Renaming /home/user/vite-template/SUPABASE_COMPLETION_SUMMARY.md.tmp.909.1764447976410 to /home/user/vite-template/SUPABASE_COMPLETION_SUMMARY.md
+2025-11-29T20:26:16.424Z [DEBUG] File /home/user/vite-template/SUPABASE_COMPLETION_SUMMARY.md written atomically
+2025-11-29T20:26:16.426Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2025-11-29T20:26:16.426Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:26:16.426Z [DEBUG] Matched 1 unique hooks for query "Write" (1 before deduplication)
+2025-11-29T20:26:21.434Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:26:21.445Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:26:21.445Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:26:21.445Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:26:21.445Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:26:23.001Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:26:28.995Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2025-11-29T20:26:28.995Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2025-11-29T20:26:28.995Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:26:28.995Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:26:28.996Z [DEBUG] Writing to temp file: /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447988996
+2025-11-29T20:26:28.996Z [DEBUG] Preserving file permissions: 100600
+2025-11-29T20:26:28.998Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-11-29T20:26:28.998Z [DEBUG] Applied original permissions to temp file
+2025-11-29T20:26:28.998Z [DEBUG] Renaming /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json.tmp.909.1764447988996 to /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json
+2025-11-29T20:26:28.998Z [DEBUG] File /home/user/.claude/todos/7efcc130-35a4-41c5-b0c9-59fae5aa74e3-agent-7efcc130-35a4-41c5-b0c9-59fae5aa74e3.json written atomically
+2025-11-29T20:26:28.998Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2025-11-29T20:26:28.998Z [DEBUG] Found 2 hook matchers in settings
+2025-11-29T20:26:28.998Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-11-29T20:26:29.009Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-11-29T20:26:29.009Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-11-29T20:26:29.009Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-11-29T20:26:29.009Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-11-29T20:26:30.515Z [DEBUG] Stream started - received first chunk
+2025-11-29T20:26:52.572Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-11-29T20:26:52.572Z [DEBUG] Found 1 hook matchers in settings
+2025-11-29T20:26:52.572Z [DEBUG] Matched 1 unique hooks for query "no match query" (1 before deduplication)
+2025-11-29T20:27:01.808Z [DEBUG] Hook output does not start with {, treating as plain text
+2025-11-29T20:27:01.813Z [DEBUG] Getting matching hook commands for SessionEnd with query: other
+2025-11-29T20:27:01.813Z [DEBUG] Found 0 hook matchers in settings
+2025-11-29T20:27:01.813Z [DEBUG] Matched 0 unique hooks for query "other" (0 before deduplication)

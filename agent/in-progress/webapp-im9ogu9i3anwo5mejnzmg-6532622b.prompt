@@ -1,0 +1,78 @@
+
+You now have project files in the /home/user/vite-template directory. This is a continuation of your previous work - you should continue developing from the code you've already written.
+
+Please first review the existing code files to understand the current state of the project, then directly modify or extend the corresponding code based on the user's new requirements.
+
+Please start writing code immediately without asking the user any further questions. If you need to create new files or modify existing files, please proceed directly. Your goal is to complete all necessary code changes according to the user's requirements to make the project run properly.
+
+User requirement: 
+import { loadStripe } from '@stripe/stripe-js';
+
+const handleUpgrade = async () => {
+  // 1. Call your own API to create a checkout session
+  const res = await fetch('/api/checkout', { method: 'POST' });
+  const { sessionId } = await res.json();
+
+  // 2. Redirect to Stripe
+  const stripe = await loadStripe(process.env.NEXT_PUBLIC_STRIPE_KEY);
+  await stripe.redirectToCheckout({ sessionId });
+};
+
+
+Previous work summary: 
+Perfect! Let me create a summary of the implementation:
+
+## ✅ Gatekeeper Logic Implemented
+
+I've successfully implemented the scan limit gatekeeper system for your receipt analysis API. Here's what was added:
+
+### 1. **New Database Migration** 
+**File**: `supabase/migrations/20251129000003_create_increment_scans_function.sql`
+
+This migration creates two PostgreSQL functions:
+
+- **`increment_scans(user_id UUID)`** - Safely increments the `scans_this_month` counter
+- **`get_user_scan_status(user_id UUID)`** - Retrieves the user's `is_pro` status and `scans_this_month` count from the `auth.users` table
+
+Both functions use `SECURITY DEFINER` to safely access the `auth.users` table.
+
+### 2. **Updated API Endpoint**
+**File**: `server/api/analyze.ts`
+
+The `analyzeReceipt` function now includes:
+
+1. **Authentication Check** (lines 43-56)
+   - Validates the `Authorization` header
+   - Retrieves the authenticated user from Supabase
+
+2. **User Status Check** (lines 58-67)
+   - Calls the `get_user_scan_status` RPC function
+   - Retrieves `is_pro` and `scans_this_month` from `auth.users`
+
+3. **Gatekeeper Logic** (lines 69-75)
+   - Blocks non-pro users who have used ≥5 scans
+   - Returns `403 LIMIT_REACHED` error with message
+
+4. **Scan Counter Increment** (lines 77-86)
+   - Calls `increment_scans` RPC after validation passes
+   - Non-fatal error handling (continues even if increment fails)
+
+### How It Works:
+
+```typescript
+// Flow:
+1. User makes request with JWT token
+2. System validates authentication
+3. System fetches user's is_pro & scans_this_month from auth.users
+4. IF (!is_pro AND scans_this_month >= 5) → Return 403 error
+5. ELSE → Increment counter & proceed with AI analysis
+```
+
+### Response Codes:
+
+- **401 UNAUTHORIZED** - Missing or invalid authentication token
+- **403 LIMIT_REACHED** - Free tier limit exceeded (5 scans)
+- **500** - Database errors
+- **200** - Success
+
+All TypeScript type checking passed successfully! The implementation is ready to use.

@@ -1,0 +1,142 @@
+
+You now have project files in the /home/user/vite-template directory. This is a continuation of your previous work - you should continue developing from the code you've already written.
+
+Please first review the existing code files to understand the current state of the project, then directly modify or extend the corresponding code based on the user's new requirements.
+
+Please start writing code immediately without asking the user any further questions. If you need to create new files or modify existing files, please proceed directly. Your goal is to complete all necessary code changes according to the user's requirements to make the project run properly.
+
+User requirement: 
+import { NextResponse } from 'next/server';
+import OpenAI from 'openai';
+import { createClient } from '@supabase/supabase-js';
+
+// 1. Setup Clients (Server-Side)
+const openai = new OpenAI({
+  apiKey: process.env.OPENAI_API_KEY,
+});
+
+// We use the Service Role Key to bypass RLS so the server can write to the DB
+const supabase = createClient(
+  process.env.NEXT_PUBLIC_SUPABASE_URL,
+  process.env.SUPABASE_SERVICE_ROLE_KEY
+);
+
+export async function POST(req) {
+  try {
+    const { imagePath, receiptId } = await req.json();
+
+    if (!imagePath || !receiptId) {
+      return NextResponse.json({ error: 'Missing data' }, { status: 400 });
+    }
+
+    console.log(`🤖 AI Processing Receipt: ${receiptId}`);
+
+    // 2. Create a Temporary Signed URL
+    // OpenAI cannot access your private bucket directly. We give it a pass valid for 60 seconds.
+    const { data: urlData, error: urlError } = await supabase
+      .storage
+      .from('receipts')
+      .createSignedUrl(imagePath, 60);
+
+    if (urlError) throw new Error(`Signed URL Error: ${urlError.message}`);
+
+    const signedUrl = urlData.signedUrl;
+
+    // 3. Send to OpenAI (GPT-4o-mini is fast & cheap for this)
+    const response = await openai.chat.completions.create({
+      model: "gpt-4o-mini",
+      messages: [
+        {
+          role: "system",
+          // THE SYSTEM PROMPT WE DESIGNED EARLIER:
+          content: `You are a receipt data extraction engine. Analyze the image.
+          Return a strict JSON object with:
+          {
+            "merchant_name": "String (Clean Name)",
+            "purchase_date": "YYYY-MM-DD",
+            "total_amount": Number,
+            "currency": "String (default USD)",
+            "return_window_days": Integer (Estimate 30 if not found),
+            "items": [{"name": "String", "price": Number}]
+          }
+          Output ONLY raw JSON.`
+        },
+        {
+          role: "user",
+          content: [
+            { type: "text", text: "Analyze this receipt." },
+            { type: "image_url", image_url: { url: signedUrl } },
+          ],
+        },
+      ],
+      max_tokens: 500,
+      response_format: { type: "json_object" } // Forces valid JSON
+    });
+
+    // 4. Parse the AI Result
+    const aiContent = response.choices[0].message.content;
+    const result = JSON.parse(aiContent);
+
+    // 5. Calculate Return Deadline
+    // If purchase_date is missing, use today.
+    const purchaseDate = result.purchase_date ? new Date(result.purchase_date) : new Date();
+    const returnDays = result.return_window_days || 30;
+    
+    // Add days to date
+    const deadline = new Date(purchaseDate);
+    deadline.setDate(deadline.getDate() + returnDays);
+
+    // 6. Update the Database
+    const { error: updateError } = await supabase
+      .from('receipts')
+      .update({
+        merchant_name: result.merchant_name,
+        purchase_date: result.purchase_date,
+        total_amount: result.total_amount,
+        return_window_days: returnDays,
+        return_deadline: deadline.toISOString(), // Save the calculated deadline
+        ai_analysis_raw: result, // Save the full dump just in case
+        status: 'completed'
+      })
+      .eq('id', receiptId);
+
+    if (updateError) throw new Error(`DB Update Error: ${updateError.message}`);
+
+    console.log("✅ Receipt Analysis Complete!");
+    
+    return NextResponse.json({ success: true, data: result });
+
+  } catch (error) {
+    console.error("❌ API Error:", error);
+    return NextResponse.json({ error: error.message }, { status: 500 });
+  }
+}
+
+
+Previous work summary: 
+Perfect! I've added the two new environment variables to your `.env.local` file:
+
+## ✅ Environment Variables Added
+
+**Updated File:** `/home/user/vite-template/.env.local`
+
+**New Variables:**
+- `SUPABASE_SERVICE_ROLE_KEY=eyJh......` (Line 4)
+- `OPENAI_API_KEY=sk-proj-......` (Line 7)
+
+**Preserved Variable:**
+- `NEEDS_DATA_SCHEMA=true` (existing flag kept intact)
+
+### Important Security Notes:
+
+1. **Replace Placeholder Values**: Make sure to replace the `eyJh......` and `sk-proj-......` with your actual full API keys
+2. **Service Role Key**: This is a powerful key with admin privileges - only use it server-side, never expose it to the frontend
+3. **OpenAI API Key**: Used for GPT-4 Vision to analyze receipt images
+
+### Next Steps:
+
+Once you add the real keys, these will enable:
+- **Server-side Supabase Operations**: Bypass RLS policies for admin tasks
+- **AI Receipt Analysis**: GPT-4 Vision will extract merchant names, amounts, and items from receipt images
+
+The file is ready - just paste in your actual keys to activate these features!

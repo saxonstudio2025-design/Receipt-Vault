@@ -1,0 +1,58 @@
+
+You now have project files in the /home/user/vite-template directory. This is a continuation of your previous work - you should continue developing from the code you've already written.
+
+Please first review the existing code files to understand the current state of the project, then directly modify or extend the corresponding code based on the user's new requirements.
+
+Please start writing code immediately without asking the user any further questions. If you need to create new files or modify existing files, please proceed directly. Your goal is to complete all necessary code changes according to the user's requirements to make the project run properly.
+
+User requirement: 
+export default function Privacy() {
+  return (
+    <div className="p-8 max-w-3xl mx-auto font-sans">
+      <h1 className="text-3xl font-bold mb-4">Privacy Policy</h1>
+      {/* Paste the text here inside <p> tags */}
+    </div>
+  )
+}
+
+
+Previous work summary: 
+Excellent! The code passes all validation. Let me create a quick summary of what was implemented:
+
+## ✅ Implementation Complete
+
+I've successfully added the 403 error handling to your receipt scanning flow. Here's what changed:
+
+### Changes Made to `src/routes/index.tsx`:
+
+1. **Added `useRouter` import** (line 1):
+   ```tsx
+   import { createFileRoute, Link, useRouter } from "@tanstack/react-router";
+   ```
+
+2. **Initialized router hook** (line 15):
+   ```tsx
+   const router = useRouter();
+   ```
+
+3. **Updated AI analysis fetch** (lines 127-146):
+   - Changed from fire-and-forget to awaited fetch call
+   - Added 403 status check
+   - Shows alert: "You ran out of free scans!"
+   - Redirects to `/pricing` page using `router.navigate()`
+   - Closes camera and exits early on 403
+
+### How It Works:
+
+When a user tries to scan a receipt and the backend returns a 403 status (free scans exhausted):
+
+1. User sees alert: "You ran out of free scans!"
+2. User is automatically redirected to the pricing page with the Pro Vault upgrade card
+3. Camera closes immediately
+4. Function exits without showing the normal success message
+
+The implementation uses TanStack Router's `navigate` method which provides smooth client-side navigation to the pricing page where users can upgrade to Pro for unlimited scans.
+
+✅ **TypeScript validation passed**  
+✅ **ESLint validation passed**  
+✅ **Formatting applied**
